@@ -16,7 +16,7 @@
         {% for p in packages %}
         <div class="prow{% if p.soon %} soon{% endif %}">
           <div><h3>{{ p.name }}</h3><div class="price">{{ p.price }}{% if p.note %}<small>{{ p.note }}</small>{% endif %}</div>{% if p.offer %}<span class="offer">{{ p.offer }}</span>{% endif %}</div>
-          <div><ul>{% for i in p['items'] %}<li>{{ i }}</li>{% endfor %}</ul>{% if p.link %}<a class="more-link" href="{{ p.link[0] }}">{{ p.link[1] }} →</a>{% endif %}</div>
+          <div><ul>{% for i in p['items'] %}<li>{{ i }}</li>{% endfor %}</ul>{% if p.link %}<a class="more-link" href="{{ p.link[0] }}">{{ p.link[1] }}</a>{% endif %}</div>
           <div class="ready">Ready in<b>{{ p.ready }}</b></div>
         </div>
         {% endfor %}

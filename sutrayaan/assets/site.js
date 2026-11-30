@@ -13,7 +13,7 @@
   let len=0;
   function layoutThread(){
     const knots=$$("[data-knot] .knot");
-    if(!path||window.innerWidth<1280||knots.length<2){if(path)path.setAttribute("d","");len=0;return}
+    if(!path||window.innerWidth<1280||knots.length<2||document.body.classList.contains("home")){if(path)path.setAttribute("d","");len=0;return}
     const mb=main.getBoundingClientRect(); const x0=Math.max(18,(mb.width-1160)/2-26);
     const pts=knots.map(k=>{const r=k.getBoundingClientRect();return [r.left+r.width/2-mb.left, r.top+r.height/2-mb.top]});
     let d=`M${x0} 0 C ${x0} ${pts[0][1]*.5}, ${pts[0][0]} ${pts[0][1]*.5}, ${pts[0][0]} ${pts[0][1]}`;
@@ -42,6 +42,18 @@
     $$(".sec-head,.demo,.case,.problems>div,.pack,.prow,.steps li,.quote,.faq,.audit-copy,form.card,.timebox,.promise,.principles>div,.ccard,.name-block,.note-box,.r-sec").forEach(el=>{el.classList.add("reveal"); if(el.getBoundingClientRect().top>innerHeight*.9) el.classList.add("below"); io.observe(el);});
     $$(".demos,.problems,.packs,.steps,.principles,.ccards").forEach(g=>[...g.children].forEach((c,i)=>c.style.transitionDelay=(i*90)+"ms"));
   }
+
+  // line drawings start when they come into view
+  const drawIO=("IntersectionObserver" in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");drawIO.unobserve(e.target)}}),{threshold:.2}):null;
+  $$(".zig").forEach(el=>drawIO?drawIO.observe(el):el.classList.add("in"));
+  // zig-zag thread: passes through each icon, travelling sideways first so it never crosses the text
+  function layoutZig(){$$(".zig").forEach(z=>{const p=z.querySelector(".zline path"), svg=z.querySelector(".zline"); if(!p) return;
+    const zb=z.getBoundingClientRect(); svg.setAttribute("viewBox",`0 0 ${zb.width} ${zb.height}`);
+    const c=[...z.querySelectorAll(".z > svg")].map(i=>{const r=i.getBoundingClientRect();return [r.left+r.width/2-zb.left,r.top+r.height/2-zb.top]});
+    if(c.length<2) return; let d=`M${c[0][0]-60} ${c[0][1]} L${c[0][0]} ${c[0][1]}`;
+    for(let i=1;i<c.length;i++){const [ax,ay]=c[i-1],[bx,by]=c[i]; d+=` C ${ax+(bx-ax)*1.1} ${ay}, ${bx} ${ay+(by-ay)*.35}, ${bx} ${by}`;}
+    const l=c[c.length-1]; d+=` C ${l[0]} ${l[1]+80}, ${l[0]+140} ${l[1]+60}, ${zb.width} ${l[1]+40}`; p.setAttribute("d",d);});}
+  layoutZig(); addEventListener("resize",layoutZig); (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(layoutZig);
 
   // audit form (home, free audit, contact)
   const form=$("#auditForm"); if(!form) return;
