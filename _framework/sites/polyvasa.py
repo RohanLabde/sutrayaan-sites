@@ -85,6 +85,6 @@ SITE = {
          "descError":"Describe the part, or attach a file and write its name here.","docsDone":"We will email the vendor pack within one working day.",
          "quoteDone":"Our engineers will reply with DFM notes and pricing within 72 hours.","procLabel":"Part","materialLabel":"Material",
          "examples":[
-           {"ref":"RFQ-EXAMPLE-201","type":"New mould + parts","process":"Housing / cover","material":"PC-ABS","qty":"2,00,000 a year","name":"Rahul","company":"Voltix Switchgear (example)","city":"Nashik, India","desc":"Mould: Need a new mould · Switch housing, 2-cavity","status":"New","hoursAgo":5},
-           {"ref":"RFQ-EXAMPLE-200","type":"Quote for a part","process":"Closure / cap","material":"PP","qty":"40 lakh a year","name":"Neha","company":"FreshKart Foods (example)","city":"Mumbai, India","desc":"38 mm flip-top cap, food grade","status":"Quoted","hoursAgo":50}]},
+           {"ref":"RFQ-EXAMPLE-201","type":"New mould + parts","process":"Housing / cover","material":"PC-ABS","qty":"2,00,000 a year","name":"Rahul","company":"Switchgear maker (sample)","city":"Nashik, India","desc":"Mould: Need a new mould · Switch housing, 2-cavity","status":"New","hoursAgo":5},
+           {"ref":"RFQ-EXAMPLE-200","type":"Quote for a part","process":"Closure / cap","material":"PP","qty":"40 lakh a year","name":"Neha","company":"Packaged foods brand (sample)","city":"Mumbai, India","desc":"38 mm flip-top cap, food grade","status":"Quoted","hoursAgo":50}]},
 }

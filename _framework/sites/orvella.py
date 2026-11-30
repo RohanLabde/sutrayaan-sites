@@ -93,6 +93,6 @@ SITE = {
          "descError":"","docsDone":"We will email the documents within one working day.",
          "quoteDone":"Our team will reply with price and documents within 24 hours.","procLabel":"Product","materialLabel":"Grade",
          "examples":[
-           {"ref":"RFQ-EXAMPLE-301","type":"Sample request","process":"TBAB · 1643-19-2","material":"Pharma (IP / BP / USP)","qty":"1 kg sample","name":"Kenji","company":"Hoshino Pharma (example)","city":"Osaka, Japan","desc":"Packing: 25 kg drum · API intermediate","status":"New","hoursAgo":6},
-           {"ref":"RFQ-EXAMPLE-300","type":"Price quote","process":"Triethyl citrate · 77-93-0","material":"Pharma (IP / BP / USP)","qty":"5 MT a quarter","name":"Ana","company":"Lumen Coatings (example)","city":"São Paulo, Brazil","desc":"CIF Santos","status":"Quoted","hoursAgo":72}]},
+           {"ref":"RFQ-EXAMPLE-301","type":"Sample request","process":"TBAB · 1643-19-2","material":"Pharma (IP / BP / USP)","qty":"1 kg sample","name":"Kenji","company":"Pharma formulator (sample)","city":"Osaka, Japan","desc":"Packing: 25 kg drum · API intermediate","status":"New","hoursAgo":6},
+           {"ref":"RFQ-EXAMPLE-300","type":"Price quote","process":"Triethyl citrate · 77-93-0","material":"Pharma (IP / BP / USP)","qty":"5 MT a quarter","name":"Ana","company":"Coatings maker (sample)","city":"São Paulo, Brazil","desc":"CIF Santos","status":"Quoted","hoursAgo":72}]},
 }

@@ -46,7 +46,7 @@ PAGES = [
          desc="A full example of Sutrayaan's process review: how an order moves from enquiry to payment, where it slips, and a fixed quote for Zoho CRM."),
     dict(key="contact", path="/contact/", tpl="contact.html.j2",
          title="Contact Sutrayaan · WhatsApp and Email",
-         desc="WhatsApp +91 99675 55168 or email rohan@sutrayaan.com. Serving Mumbai, Thane, Navi Mumbai, Palghar, Bhiwandi and Pune."),
+         desc="WhatsApp +91 99675 55168 or email rohan@sutrayaan.com. Serving Mumbai, Thane, Navi Mumbai, Vasai, Palghar, Bhiwandi and Pune."),
 ]
 
 DEMOS = [
@@ -86,7 +86,7 @@ GUIDES = [
          title="CRM vs ERP for Manufacturers: Which Do You Need First? · Sutrayaan",
          desc="A CRM manages enquiries and quotes before the order; an ERP manages production, stock and billing after it. Costs, options and which a factory needs first.",
          h="CRM or ERP: which does a manufacturer need first?", kicker="CRM and ERP",
-         published="2026-11-14", updated="2026-11-14", updated_label="14 November 2026", article=True),
+         published="2026-11-14", updated="2026-11-30", updated_label="30 November 2026", article=True),
     dict(key="guide-zoho-salesforce", path="/guides/zoho-vs-salesforce-for-manufacturers/", tpl="guide_zoho_salesforce.html.j2",
          title="Zoho vs Salesforce for Indian Manufacturers: Which CRM Fits? · Sutrayaan",
          desc="Zoho costs ₹400 to ₹2,600 per user a month; Salesforce $25 to $175 and more. Prices, setup cost, and which CRM suits which size of manufacturer.",
@@ -111,7 +111,7 @@ PACKAGES = [
     dict(name="Website", price="From ₹30,000", ready="2–3 weeks",
          items=["6–8 pages written in your industry's terms", "Product and capability pages", "Quote form with drawing or file upload",
                 "Works on every phone", "Google Business Profile set up", "Domain and hosting set up in your company's name"]),
-    dict(name="Enquiry tracker", price="From ₹10,000", offer="Free with a website · launch offer", ready="3–5 days",
+    dict(name="Enquiry tracker", price="From ₹10,000", offer="Included with every website", ready="3–5 days",
          items=["Every enquiry saved to your Google Sheet", "Instant email alert", "Status from New to Won", "Monthly enquiry report"]),
     dict(name="Monthly care", price="From ₹3,000 a month", ready="Ongoing",
          items=["Text and photo updates", "Backups and uptime checks", "Monthly report and a 30-minute call"]),

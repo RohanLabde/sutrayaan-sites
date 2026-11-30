@@ -96,6 +96,6 @@ SITE = {
          "descError":"","docsDone":"We will email the vendor pack within one working day.",
          "quoteDone":"We will send a dieline and price within 48 hours.","procLabel":"Style","materialLabel":"Ply",
          "examples":[
-           {"ref":"RFQ-EXAMPLE-401","type":"Quote for boxes","process":"Regular slotted (RSC)","material":"5-ply","qty":"30,000 a month","name":"Imran","company":"Spice Route Foods (example)","city":"Bhiwandi, Thane","desc":"Box size: 400 × 300 × 250 · Printing: 2 colours","status":"New","hoursAgo":3},
-           {"ref":"RFQ-EXAMPLE-400","type":"Sample request","process":"Die-cut / mailer","material":"3-ply","qty":"8,000 a month","name":"Priya","company":"Kalaa Footwear (example)","city":"Mumbai","desc":"E-commerce mailer, 1 colour","status":"Quoted","hoursAgo":60}]},
+           {"ref":"RFQ-EXAMPLE-401","type":"Quote for boxes","process":"Regular slotted (RSC)","material":"5-ply","qty":"30,000 a month","name":"Imran","company":"Spice exporter (sample)","city":"Bhiwandi, Thane","desc":"Box size: 400 × 300 × 250 · Printing: 2 colours","status":"New","hoursAgo":3},
+           {"ref":"RFQ-EXAMPLE-400","type":"Sample request","process":"Die-cut / mailer","material":"3-ply","qty":"8,000 a month","name":"Priya","company":"Footwear brand (sample)","city":"Mumbai","desc":"E-commerce mailer, 1 colour","status":"Quoted","hoursAgo":60}]},
 }

@@ -46,8 +46,11 @@
   // audit form (home, free audit, contact)
   const form=$("#auditForm"); if(!form) return;
   function setErr(id,msg){const el=document.querySelector('.err[data-for="'+id+'"]');if(!el)return;el.hidden=!msg;el.textContent=msg||"";$("#"+id).classList.toggle("invalid",!!msg)}
-  const v=id=>($("#"+id).value||"").trim();
-  $$("#auditForm input").forEach(i=>i.addEventListener("input",()=>setErr(i.id,"")));
+  const v=id=>{const el=$("#"+id);return el?(el.value||"").trim():""};
+  const topic=new URLSearchParams(location.search).get("topic"), tsel=$("#a_topic");
+  if(topic&&tsel){const o=[...tsel.options].find(o=>o.dataset.key===topic); if(o) tsel.value=o.value;}
+  const btnLabel=$("#aBtn").textContent;
+  $$("#auditForm input,#auditForm textarea").forEach(i=>i.addEventListener("input",()=>setErr(i.id,"")));
   form.addEventListener("submit",async e=>{
     e.preventDefault(); let ok=true;
     [["a_name","Enter your name."],["a_company","Enter your company name."]].forEach(([id,m])=>{const b=!v(id);setErr(id,b?m:"");if(b)ok=false});
@@ -59,10 +62,10 @@
     if(!ok) return;
     const btn=$("#aBtn"); btn.classList.add("loading"); btn.textContent="Sending";
     try{
-      const r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"create",site:"sutrayaan",brand:"Sutrayaan",website:v("a_web"),type:form.dataset.type||"Free website audit",process:v("a_ind"),material:v("a_prob"),qty:"—",name:v("a_name"),company:v("a_company"),email:em,phone:ph,desc:"Current website: "+(v("a_site")||"none")+" · Sent from: "+location.pathname,files:[],nda:false})});
+      const r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"create",site:"sutrayaan",brand:"Sutrayaan",website:v("a_web"),type:form.dataset.type||"Free website audit",process:v("a_ind")||v("a_topic"),material:v("a_prob")||"—",qty:"—",name:v("a_name"),company:v("a_company"),email:em,phone:ph,desc:(form.dataset.mode==="contact"?"Message: "+(v("a_msg")||"(none)"):"Current website: "+(v("a_site")||"none"))+" · Sent from: "+location.pathname,files:[],nda:false})});
       const j=await r.json(); if(!j.ok) throw 0;
       $("#aRef").textContent=j.ref; form.hidden=true; $("#aDone").hidden=false; setTimeout(layoutThread,20);
     }catch(err){ $("#aErr").hidden=false; $("#aErr").textContent="We couldn't send that just now. Please WhatsApp us on +91 99675 55168."; }
-    btn.classList.remove("loading"); btn.textContent="Send my audit request";
+    btn.classList.remove("loading"); btn.textContent=btnLabel;
   });
 })();

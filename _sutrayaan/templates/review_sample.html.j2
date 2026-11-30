@@ -23,7 +23,7 @@
       {{ M.eyebrow("Sample process review") }}
       <h1>See where orders slip, <em>before you buy software.</em></h1>
       <p class="lede">A full example of our paid process review for growing manufacturers. The company below is fictional; the structure is what you get.</p>
-      <div class="row no-print"><a class="btn btn-primary" href="/contact/">Ask about a review</a><button class="btn btn-ghost" type="button" onclick="window.print()">Save as PDF</button></div>
+      <div class="row no-print"><a class="btn btn-primary" href="/contact/?topic=crm">Ask about a review</a><button class="btn btn-ghost" type="button" onclick="window.print()">Save as PDF</button></div>
     </div>
   </section>
 
@@ -112,5 +112,5 @@
     </div>
   </section>
 
-{{ M.cta_band("Want to see where <em>your orders slip?</em>", "Tell us about your team and how enquiries reach you. We'll reply within 24 hours with a fixed price for the review.", btn="Ask about a review", href="/contact/") }}
+{{ M.cta_band("Want to see where <em>your orders slip?</em>", "Tell us about your team and how enquiries reach you. We'll reply within one working day with a fixed price for the review.", btn="Ask about a review", href="/contact/?topic=crm", ghost=None) }}
 {% endblock %}

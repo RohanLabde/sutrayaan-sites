@@ -975,9 +975,9 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--accent-soft)}
   function exampleLeads(){
     const now=Date.now(), iso=h=>new Date(now-h*36e5).toISOString();
     return [
-      {ref:"RFQ-EXAMPLE-101",type:"Quote for a part",process:"CNC turning",name:"Anjali",company:"Kirti Pumps (example)",city:"Pune, India",material:"SS410",qty:"3,000 pcs",desc:"Impeller shaft Ø32 h6, 280 mm long",files:["IMP-SHAFT-R2.pdf"],status:"New",createdAt:iso(3),example:true},
-      {ref:"RFQ-EXAMPLE-100",type:"Prototype / sample",process:"VMC / HMC milling",name:"Markus",company:"Weber Hydraulik (example)",city:"Stuttgart, Germany",material:"Al 6082",qty:"20 pcs",desc:"Manifold block, 6 ports, G1/4",files:["MB-6P.step"],status:"New",createdAt:iso(30),example:true},
-      {ref:"RFQ-EXAMPLE-099",type:"Quote for a part",process:"Fittings / threading",name:"Faisal",company:"Gulf Fluid Systems (example)",city:"Dubai, UAE",material:"SS316",qty:"10,000 pcs",desc:"Male connector 1/2\" NPT × 12 mm",files:[],status:"Quoted",createdAt:iso(120),example:true}
+      {ref:"RFQ-EXAMPLE-101",type:"Quote for a part",process:"CNC turning",name:"Anjali",company:"Pump OEM (sample)",city:"Pune, India",material:"SS410",qty:"3,000 pcs",desc:"Impeller shaft Ø32 h6, 280 mm long",files:["IMP-SHAFT-R2.pdf"],status:"New",createdAt:iso(3),example:true},
+      {ref:"RFQ-EXAMPLE-100",type:"Prototype / sample",process:"VMC / HMC milling",name:"Markus",company:"Hydraulics OEM (sample)",city:"Stuttgart, Germany",material:"Al 6082",qty:"20 pcs",desc:"Manifold block, 6 ports, G1/4",files:["MB-6P.step"],status:"New",createdAt:iso(30),example:true},
+      {ref:"RFQ-EXAMPLE-099",type:"Quote for a part",process:"Fittings / threading",name:"Faisal",company:"Fittings distributor (sample)",city:"Dubai, UAE",material:"SS316",qty:"10,000 pcs",desc:"Male connector 1/2\" NPT × 12 mm",files:[],status:"Quoted",createdAt:iso(120),example:true}
     ];
   }
   let EX=null; function exLeads(){ return EX||(EX=exampleLeads()); }
