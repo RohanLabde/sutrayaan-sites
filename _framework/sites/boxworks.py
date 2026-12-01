@@ -21,10 +21,10 @@ SITE = {
   "logo": '<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 3l15 8v16l-15 8-15-8V11z" fill="var(--accent)"/><path d="M4 11l15 8 15-8M19 19v16" fill="none" stroke="var(--accent-ink)" stroke-width="2"/></svg>',
   "favicon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'><path d='M19 3l15 8v16l-15 8-15-8V11z' fill='#D9480F'/><path d='M4 11l15 8 15-8M19 19v16' fill='none' stroke='#fff' stroke-width='2'/></svg>",
   "radius": "2px",
-  "fonts": {"url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Work+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap",
-            "display": '"Bricolage Grotesque","Segoe UI",system-ui,sans-serif', "body": '"Work Sans","Segoe UI",system-ui,sans-serif', "mono": '"DM Mono",ui-monospace,Menlo,Consolas,monospace'},
+  "fonts": {"url": "https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap",
+            "display": '"Onest","Segoe UI",system-ui,sans-serif', "body": '"Onest","Segoe UI",system-ui,sans-serif', "mono": '"Onest","Segoe UI",system-ui,sans-serif'},
   "palette": {
-    "light": {"paper":"#EFE7DA","panel":"#FFFCF7","ink":"#1B1712","ink-2":"#5E5547","line":"#D9CBB5","accent":"#D9480F","accent-ink":"#FFFFFF","accent-soft":"#FBE3D6","stamp":"#9C2F0B","ok":"#2E7D32","warn":"#9A6200","banner":"#1B1712","banner-ink":"#EFE6D8"},
+    "light": {"paper":"#F3EEE3","panel":"#FFFFFF","ink":"#172446","ink-2":"#4A5574","line":"#E2D9C6","accent":"#2F4BC4","accent-ink":"#FFFFFF","accent-soft":"#FBE3D6","stamp":"#9C2F0B","ok":"#2E7D32","warn":"#9A6200","banner":"#1B1712","banner-ink":"#EFE6D8"},
     "dark":  {"paper":"#15120E","panel":"#1E1A15","ink":"#F1E9DC","ink-2":"#B5A894","line":"#3A3228","accent":"#FF7A3D","accent-ink":"#2A0E00","accent-soft":"#3A2216","stamp":"#FF9A6E","ok":"#79C57E","warn":"#E8B04B","banner":"#0B0907","banner-ink":"#E4DACB"},
     "img": {"img-ink":"#FFF8EE","img-ink-2":"#E3D5C1","img-shade":"#120E0A","img-accent":"#FFB088"}},
   "images": {

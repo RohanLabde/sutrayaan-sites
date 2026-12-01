@@ -9,6 +9,7 @@
     $$("nav.main a").forEach(a=>{ if(a.dataset.nav===name) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
     $("#mainNav").classList.remove("open"); $("#menuBtn").setAttribute("aria-expanded","false");
     if(name==="quote" && pendingPrefill==="docs"){ $("#f_type").value=S.docsType; }
+    if(name==="quote" && pendingPrefill==="sample"){ const o=[...$("#f_type").options].find(o=>/sample/i.test(o.value)); if(o) $("#f_type").value=o.value; }
     pendingPrefill=null;
     window.scrollTo(0,0);
   }

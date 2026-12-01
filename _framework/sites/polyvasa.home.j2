@@ -1,0 +1,102 @@
+<div class="view" id="v-home">
+  <section class="pv-hero">
+    <div class="wrap pv-hero-in">
+      <div class="pv-copy">
+        <h1>Moulded parts that fit first time.</h1>
+        <p>Closures, technical parts and assemblies in engineering plastics. Our own tool room builds every mould.</p>
+        <div class="row">
+          <a class="btn btn-primary" href="#quote">Send a part drawing</a>
+          <a class="pv-link" href="#capabilities">See what we mould</a>
+        </div>
+      </div>
+      <div class="pv-stage" aria-hidden="true">
+        <div class="pv-photo">{{ img('capsclose', '', lazy=False, sizes='(max-width:900px) 80vw, 420px') }}</div>
+        <div class="pv-card c1 sk-float"><span class="ok"><svg viewBox="0 0 20 20" width="18" height="18"><path d="M5 10.5l3.2 3L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>T1 samples approved</b><small>Mould PV-214, 16 cavities</small></div></div>
+        <div class="pv-card c2 sk-float"><small>Cycle time</small><b>11.8 s</b><svg viewBox="0 0 120 34" width="120" height="34"><path d="M2 26 L18 22 L34 24 L50 14 L66 17 L82 9 L98 12 L118 6" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="pv-card c3 sk-float"><small>Cavities running</small><div class="cav">{% for i in range(16) %}<i></i>{% endfor %}</div><b>16 of 16</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pv-certs">
+    <div class="wrap">
+      <p>Certified for automotive, appliance and medical work</p>
+      <ul>
+        <li><b>IATF</b><span>16949</span></li>
+        <li><b>ISO</b><span>9001</span></li>
+        <li><b>ISO</b><span>14001</span></li>
+        <li><b>ISO</b><span>13485</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="pv-big">
+    <div class="wrap">
+      <p class="lbl">Parts we mould every year</p>
+      <p class="num" aria-label="4 crore plus">4 crore+</p>
+      <p class="sub">From 28 mm caps to 2.4 kg bumper covers, on 32 presses that run three shifts a day.</p>
+      <ul class="pv-facts">
+        <li><b>32</b><span>presses, 80 to 650 tonnes</span></li>
+        <li><b>120+</b><span>moulds built in-house</span></li>
+        <li><b>0.4%</b><span>rejection rate last year</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="pv-feat">
+    <div class="wrap">
+      <h2>What we make for you</h2>
+      <div class="pv-cards">
+        <a href="#capabilities" class="pv-fc t1"><h3>Closures and caps</h3><p>Flip-top, child-resistant and tamper-evident.</p>{{ img('capsclose', 'Colourful moulded plastic caps', sizes='(max-width:700px) 90vw, 300px') }}</a>
+        <a href="#capabilities" class="pv-fc t2"><h3>Engineering parts</h3><p>Glass-filled nylon, PC and POM to ±0.05 mm.</p>{{ img('robot', 'Robot taking parts out of a moulding press', sizes='(max-width:700px) 90vw, 300px') }}</a>
+        <a href="#capabilities" class="pv-fc t3"><h3>Moulds and prototypes</h3><p>DFM, mould-flow and T1 samples in 4 to 6 weeks.</p>{{ img('proto', 'Prototype parts being made', sizes='(max-width:700px) 90vw, 300px') }}</a>
+        <a href="#capabilities" class="pv-fc t4"><h3>Assembly and printing</h3><p>Pad printing, ultrasonic welding and kitting.</p>{{ img('blue', 'Moulded blue plastic parts', sizes='(max-width:700px) 90vw, 300px') }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pv-dark-s">
+    <div class="wrap">
+      <div class="pv-dark">
+        <div class="pv-dark-copy">
+          <p class="pv-tag">Free DFM review</p>
+          <h2>Send a drawing. Get notes from a toolmaker.</h2>
+          <p>Before we quote, our tool room checks your part for sink marks, weak ribs and gate marks. You get the notes in 72 hours, even if you buy elsewhere.</p>
+          <a class="btn pv-btn-light" href="#quote">Send a drawing</a>
+        </div>
+        <div class="pv-chat" role="img" aria-label="Example review notes on a switch housing">
+          <div class="who"><span class="av">PV</span><div><b>DFM notes</b><small>Switch housing, PC-ABS</small></div></div>
+          <p class="q">Can this housing be moulded in one tool?</p>
+          <p class="a"><b>Yes, in a 2-cavity mould.</b> Three changes will help:</p>
+          <p class="a">Wall near the screw boss is 1.2 mm. Make it 1.6 mm to stop sink marks.</p>
+          <p class="a">Give the ribs 1° draft so parts release cleanly.</p>
+          <p class="a">Put the gate on the inside face, so no mark shows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pv-ind">
+    <div class="wrap">
+      <h2>Trusted by makers in five sectors</h2>
+      <ul>{% for ic,label in s.industries['items'] %}<li>{{ icon(ic) }}<span>{{ label }}</span></li>{% endfor %}</ul>
+    </div>
+  </section>
+
+  <section class="pv-steps">
+    <div class="wrap">
+      <h2>From drawing to dispatch</h2>
+      <ol>{% for b,t in s.steps['items'] %}<li><b>{{ b }}</b><span>{{ t }}</span></li>{% endfor %}</ol>
+    </div>
+  </section>
+
+  <section class="pv-end">
+    <div class="wrap">
+      <div class="pv-cta">
+        <h2>Have a part to mould?</h2>
+        <p>Send a drawing or a 3D file. You get DFM notes, mould price and piece price in 72 hours.</p>
+        <a class="btn btn-primary" href="#quote">Get a quote</a>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,154 @@
+{% set ic_ok = '<svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M5 10.5l3.2 3L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' %}
+{% set ic_doc = '<svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M6 2.5h6l3 3v12H6z M12 2.5v3h3 M8.5 10h4 M8.5 13h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>' %}
+{% set ic_flask = '<svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M8 2.5h4 M8.5 2.5v5L4 16a1 1 0 0 0 .9 1.5h10.2A1 1 0 0 0 16 16l-4.5-8.5v-5 M6 12.5h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>' %}
+{% set ic_truck = '<svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M1.5 5h10v8h-10z M11.5 8h4l3 3v2h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="5" cy="15" r="1.6" fill="currentColor"/><circle cx="15" cy="15" r="1.6" fill="currentColor"/></svg>' %}
+<div class="view" id="v-home">
+  <div class="ov-hero">
+    <div class="wrap">
+      <p class="ov-pill">Fine chemicals from Taloja, India</p>
+      <h1>Fine chemicals. The same, batch after batch.</h1>
+      <p class="lede">Phase-transfer catalysts, quaternary ammonium salts and intermediates for pharma and agro buyers in 22 countries.</p>
+      <div class="row">
+        <a class="btn ov-btn-ice" href="#quote">Request a quote</a>
+        <a class="btn ov-btn-line" href="#quote" data-prefill="sample">Ask for a sample</a>
+      </div>
+      <ul class="ov-checks">
+        <li>{{ ic_ok|safe }} CoA with every batch</li>
+        <li>{{ ic_ok|safe }} Samples in 5 days</li>
+        <li>{{ ic_ok|safe }} Reply within 24 hours</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap ov-grid-wrap">
+    <figure class="ov-grid" id="ovGrid">
+      <figcaption><b>Batch OV-2611, TBAB for a pharma buyer in Germany.</b> Ten working days from order to dispatch.</figcaption>
+      <div class="g" role="table" aria-label="Batch timeline over two working weeks">
+        <div class="hd" role="row"><span role="columnheader"></span>
+          {% for d in ['M','T','W','T','F','M','T','W','T','F'] %}<span role="columnheader" class="{{ 'wk' if loop.index in [1,6] else '' }}">{{ d }}</span>{% endfor %}</div>
+        <div class="r" role="row" style="--i:0"><div class="lab" role="rowheader"><b>Order and inputs</b><small>PO confirmed, raw materials tested</small></div>
+          <i class="ico c1">{{ ic_doc|safe }}</i><i class="ico c2">{{ ic_flask|safe }}</i></div>
+        <div class="r" role="row" style="--i:1"><div class="lab" role="rowheader"><b>Reaction and purification</b><small>Reactor R-6, 4 KL glass-lined</small></div>
+          <i class="gbar"><span>4,000 kg</span></i></div>
+        <div class="r" role="row" style="--i:2"><div class="lab" role="rowheader"><b>QC testing</b><small>Assay, water content, appearance</small></div>
+          <i class="ico ok c4">{{ ic_ok|safe }}</i><i class="ico ok c6">{{ ic_ok|safe }}</i><i class="ico ok c8 big">{{ ic_ok|safe }}<em>99.6%</em></i></div>
+        <div class="r" role="row" style="--i:3"><div class="lab" role="rowheader"><b>Documents and dispatch</b><small>CoA, SDS, packing list, FOB Nhava Sheva</small></div>
+          <i class="ico c9">{{ ic_doc|safe }}</i><i class="ico dk c10">{{ ic_truck|safe }}</i></div>
+      </div>
+    </figure>
+  </div>
+
+  <section class="ov-how">
+    <div class="ov-dark">
+      <div class="wrap">
+        <h2>How we keep every batch the same</h2>
+        <p class="sub">Three habits from 24 years of making the same molecules for the same buyers.</p>
+        <div class="ov-3">
+          <div class="ov-c">
+            <div class="ui"><p class="t">Batch record, TBAB</p>
+              <dl><div><dt>Reaction temp</dt><dd>82 °C ± 2</dd></div><div><dt>Hold time</dt><dd>6 h</dd></div><div><dt>Drying</dt><dd>55 °C, vacuum</dd></div></dl></div>
+            <h3>A locked recipe</h3><p>Every product runs from an approved batch record. Any change goes through change control, and we tell you first.</p>
+          </div>
+          <div class="ov-c">
+            <div class="ui"><p class="t">Tests on this batch</p>
+              <ul class="tests"><li><span>Raw materials</span><b>Pass</b></li><li><span>In-process</span><b>Pass</b></li><li><span>Final release</span><b>Pass</b></li></ul></div>
+            <h3>Tested three times</h3><p>Inputs, in-process and final release are each checked in our own HPLC and GC lab.</p>
+          </div>
+          <div class="ov-c">
+            <div class="ui"><p class="t">Retained samples</p>
+              <div class="jars">{% for j in ['2611','2610','2609','2608','2607'] %}<span><i></i>{{ j }}</span>{% endfor %}</div></div>
+            <h3>A sample kept for two years</h3><p>We keep part of every batch, so any question can be checked against the real material.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ov-docs">
+    <div class="wrap ov-side">
+      <div class="ov-side-copy">
+        <h2>Paperwork, ready before you ask</h2>
+        <p>Your quality team gets every document with the shipment. No chasing, no waiting for a CoA after the goods arrive.</p>
+        <a class="ov-link" href="#quality">How our QC lab works</a>
+      </div>
+      <div class="ov-panel">
+        <div class="ph"><b>Batch OV-2611</b><span>5 documents</span></div>
+        <ul class="docs">
+          <li><span class="d">{{ ic_doc|safe }}</span><span class="n"><b>Certificate of analysis</b><small>Assay 99.6%, water 0.3%</small></span><span class="st">Sent</span></li>
+          <li><span class="d">{{ ic_doc|safe }}</span><span class="n"><b>Safety data sheet</b><small>GHS format, 16 sections</small></span><span class="st">Sent</span></li>
+          <li><span class="d">{{ ic_doc|safe }}</span><span class="n"><b>Technical data sheet</b><small>Grade and specification</small></span><span class="st">Sent</span></li>
+          <li><span class="d">{{ ic_doc|safe }}</span><span class="n"><b>Certificate of origin</b><small>For customs clearance</small></span><span class="st">Sent</span></li>
+          <li><span class="d">{{ ic_doc|safe }}</span><span class="n"><b>Packing list</b><small>16 drums of 250 kg</small></span><span class="st">Sent</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap ov-side rev">
+      <div class="ov-side-copy">
+        <h2>38 products, made in-house</h2>
+        <p>Phase-transfer catalysts and quaternary salts are our core. We also make intermediates to your specification.</p>
+        <a class="ov-link" href="#capabilities">See all products</a>
+      </div>
+      <div class="ov-panel">
+        <div class="ph"><b>Phase-transfer catalysts</b><span>Assay 99% or higher</span></div>
+        <table class="prods">
+          <thead><tr><th>Product</th><th>CAS number</th></tr></thead>
+          <tbody>
+            <tr><td><b>TBAB</b> Tetrabutylammonium bromide</td><td>1643-19-2</td></tr>
+            <tr><td><b>TBAC</b> Tetrabutylammonium chloride</td><td>1112-67-0</td></tr>
+            <tr><td><b>TBAHS</b> Tetrabutylammonium hydrogen sulfate</td><td>32503-27-8</td></tr>
+            <tr><td><b>TEBA</b> Benzyltriethylammonium chloride</td><td>56-37-1</td></tr>
+            <tr><td><b>CTAB</b> Cetyltrimethylammonium bromide</td><td>57-09-0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ov-start">
+    <div class="wrap">
+      <h2>Two ways to start</h2>
+      <p class="sub">Both get a reply from our technical team within 24 hours.</p>
+      <div class="ov-2">
+        <div class="ov-s a">
+          <div class="ui">
+            <div class="f"><span>Product</span><b>TBAB</b></div>
+            <div class="f"><span>Purity</span><b>99% or higher</b></div>
+            <div class="f"><span>Quantity</span><b>2 MT a month</b></div>
+            <div class="f"><span>Port</span><b>Hamburg</b></div>
+          </div>
+          <h3>Send your specification</h3>
+          <p>Product name or CAS number, grade and quantity. We reply with a price, TDS and SDS.</p>
+          <a class="btn btn-primary" href="#quote">Request a quote</a>
+        </div>
+        <div class="ov-s b">
+          <div class="ui vials">{% for v in ['TBAB','TEBA','TBAHS'] %}<div><i></i><b>{{ v }}</b><small>100 g with CoA</small></div>{% endfor %}</div>
+          <h3>Test a sample first</h3>
+          <p>Up to three products, 100 g each, with a CoA. Shipped in 5 working days.</p>
+          <a class="btn ov-btn-dark-line" href="#quote" data-prefill="sample">Ask for a sample</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ov-where">
+    <div class="wrap">
+      <h2>Exporting to 22 countries</h2>
+      <ul class="ov-tags">{% for m in s.marquee['items'] %}<li>{{ m }}</li>{% endfor %}<li>and 11 more</li></ul>
+    </div>
+  </section>
+
+  <section class="ov-end">
+    <div class="wrap">
+      <div class="ov-cta">
+        <h2>Need a price or a sample?</h2>
+        <p>Tell us the product and quantity. Our technical team replies within 24 hours.</p>
+        <a class="btn btn-primary" href="#quote">Request a quote</a>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+(function(){var g=document.getElementById('ovGrid');if(!g)return;
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){g.classList.add('in');return}
+g.classList.add('pre');var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){g.classList.add('in');o.disconnect()}},{threshold:.35});o.observe(g)})();
+</script>

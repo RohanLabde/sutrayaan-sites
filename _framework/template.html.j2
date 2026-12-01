@@ -16,19 +16,12 @@
 {{ css|safe }}
 </style>
 </head>
-<body>
+<body class="skin-{{ s.slug }}">
 {% macro img(key, alt='', lazy=True, sizes='(max-width:900px) 100vw, 50vw', style='') -%}
 {%- set id = s.images[key] -%}
 <img src="https://images.unsplash.com/photo-{{ id }}?auto=format&fit=crop&w=1600&q=70" srcset="{% for w in [640,1024,1600,2000] %}https://images.unsplash.com/photo-{{ id }}?auto=format&fit=crop&w={{ w }}&q=70 {{ w }}w{% if not loop.last %}, {% endif %}{% endfor %}" sizes="{{ sizes }}" alt="{{ alt }}"{% if lazy %} loading="lazy"{% endif %} width="1600" height="1067"{% if style %} style="{{ style }}"{% endif %}>
 {%- endmacro %}
 {% macro icon(name) -%}{{ icons[name]|safe }}{%- endmacro %}
-
-<div class="demo" role="note">
-  <div class="wrap">
-    <span>DEMO SITE · {{ s.name }} is a fictional company · stock photos from Unsplash. Built by <a href="https://sutrayaan.com/" style="color:inherit;text-decoration:underline">Sutrayaan</a>, websites for manufacturers.</span>
-    <a href="#leads">Owner view: inquiry tracker →</a>
-  </div>
-</div>
 
 <header class="site">
   <div class="wrap">
@@ -49,7 +42,7 @@
 
 <main>
 <!-- ================= HOME ================= -->
-<div class="view" id="v-home">
+{% if home_tpl %}{% include home_tpl %}{% else %}<div class="view" id="v-home">
   <div class="img-band hero">
     {{ img('hero', s.hero.alt, lazy=False, sizes='100vw') }}
     <div class="wrap">
@@ -133,6 +126,7 @@
 
   <div class="cta-band"><div class="wrap"><h2>{{ s.cta_band }}</h2><a class="btn" href="#quote">{{ s.hero.cta }}</a></div></div>
 </div>
+{% endif %}
 
 <!-- ================= PRODUCTS / CAPABILITIES ================= -->
 <div class="view" id="v-capabilities">
@@ -293,12 +287,12 @@
         <aside class="aside">
           <figure class="media" style="margin:0">{{ img(s.form.aside_img, s.form.aside_alt, style='aspect-ratio:4/3') }}</figure>
           <div class="card">
-            <h3>Talk to sales</h3>
+            <h2 class="h3">Talk to sales</h2>
             <div class="contact-line"><div><b>Email</b><br><span class="mono">{{ s.contact.email }}</span></div><button class="copy" type="button" data-copy="{{ s.contact.email }}">Copy</button></div>
             <div class="contact-line"><div><b>WhatsApp</b><br><span class="mono">{{ s.contact.phone }}</span> <span class="tag">demo</span></div><button class="copy" type="button" data-copy="{{ s.contact.phone }}">Copy</button></div>
             <div class="contact-line"><div><b>Hours</b><br><span class="muted">{{ s.contact.hours }}</span></div></div>
           </div>
-          <div class="card"><h3>{{ s.form.trust_h }}</h3><p class="muted">{{ s.form.trust_p }}</p></div>
+          <div class="card"><h2 class="h3">{{ s.form.trust_h }}</h2><p class="muted">{{ s.form.trust_p }}</p></div>
         </aside>
       </div>
     </div>
@@ -341,7 +335,8 @@
       <div><span class="eyebrow">Buyers</span><a href="#quote">{{ s.nav.cta }}</a><a href="#quote" data-prefill="docs">Vendor documents</a></div>
       <div><span class="eyebrow">Certified</span>{% for c in s.foot_certs %}<span class="mono">{{ c }}</span>{% endfor %}</div>
     </div>
-    <div class="tb-bottom"><span>{{ s.doc_no }}</span><span>Demo website by <a href="https://sutrayaan.com/" style="color:inherit">Sutrayaan</a> · fictional company · <a href="#leads" style="color:inherit">owner view</a></span></div>
+    <div class="tb-bottom"><span>{{ s.doc_no }}</span></div>
+    <p class="demo-note"><span>This is a demo website built by <a href="https://sutrayaan.com/">Sutrayaan</a>. {{ s.name }} is a fictional company, and the photos are stock images from Unsplash.</span><a href="#leads">Owner view: see the inquiry tracker</a></p>
   </div>
 </footer>
 

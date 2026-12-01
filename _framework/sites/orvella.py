@@ -18,10 +18,10 @@ SITE = {
   "logo": '<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M19 2.5l14.3 8.25v16.5L19 35.5 4.7 27.25v-16.5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 10l7.8 4.5v9L19 28l-7.8-4.5v-9z" fill="var(--accent)"/></svg>',
   "favicon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'><rect width='38' height='38' rx='5' fill='#0E2233'/><path d='M19 7l10.4 6v12L19 31l-10.4-6V13z' fill='#5DB4F0'/></svg>",
   "radius": "4px",
-  "fonts": {"url": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap",
-            "display": '"IBM Plex Sans","Segoe UI",system-ui,sans-serif', "body": '"IBM Plex Sans","Segoe UI",system-ui,sans-serif', "mono": '"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace'},
+  "fonts": {"url": "https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap",
+            "display": '"Funnel Display","Segoe UI",system-ui,sans-serif', "body": '"Instrument Sans","Segoe UI",system-ui,sans-serif', "mono": '"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace'},
   "palette": {
-    "light": {"paper":"#F3F6F8","panel":"#FFFFFF","ink":"#0E2233","ink-2":"#4A5E6E","line":"#CFD9E0","accent":"#0A6BA8","accent-ink":"#FFFFFF","accent-soft":"#DDECF6","stamp":"#B8460F","ok":"#1F7A4D","warn":"#9A6400","banner":"#0E2233","banner-ink":"#E3ECF2"},
+    "light": {"paper":"#FFFFFF","panel":"#FFFFFF","ink":"#0E1F29","ink-2":"#4D6170","line":"#DDE6EB","accent":"#0B5F8F","accent-ink":"#FFFFFF","accent-soft":"#DDECF6","stamp":"#B8460F","ok":"#1F7A4D","warn":"#9A6400","banner":"#0E2233","banner-ink":"#E3ECF2"},
     "dark":  {"paper":"#0A1520","panel":"#0F1E2B","ink":"#E3ECF2","ink-2":"#9DB0BF","line":"#22384A","accent":"#5DB4F0","accent-ink":"#04213A","accent-soft":"#12324A","stamp":"#F08A55","ok":"#66C996","warn":"#E8B04B","banner":"#050B11","banner-ink":"#CFDCE6"},
     "img": {"img-ink":"#F2F7FA","img-ink-2":"#C4D3DE","img-shade":"#081420","img-accent":"#7FC8F5"}},
   "images": {

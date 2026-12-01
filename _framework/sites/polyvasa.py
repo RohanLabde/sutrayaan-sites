@@ -7,10 +7,10 @@ SITE = {
   "logo": '<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="10" fill="var(--accent)"/><circle cx="19" cy="19" r="8.5" fill="none" stroke="var(--accent-ink)" stroke-width="2.4"/><circle cx="19" cy="19" r="3" fill="var(--accent-ink)"/></svg>',
   "favicon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'><rect width='38' height='38' rx='10' fill='#2152D6'/><circle cx='19' cy='19' r='8.5' fill='none' stroke='#fff' stroke-width='2.4'/><circle cx='19' cy='19' r='3' fill='#fff'/></svg>",
   "radius": "12px",
-  "fonts": {"url": "https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
-            "display": '"Sora","Segoe UI",system-ui,sans-serif', "body": '"Nunito Sans","Segoe UI",system-ui,sans-serif', "mono": '"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace'},
+  "fonts": {"url": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400;500;600;700;800&display=swap",
+            "display": '"Archivo","Arial",system-ui,sans-serif', "body": '"Manrope","Segoe UI",system-ui,sans-serif', "mono": '"Manrope","Segoe UI",system-ui,sans-serif'},
   "palette": {
-    "light": {"paper":"#F4F6FB","panel":"#FFFFFF","ink":"#121A2E","ink-2":"#4C5672","line":"#D3D9E8","accent":"#2152D6","accent-ink":"#FFFFFF","accent-soft":"#E2E9FC","stamp":"#D8483B","ok":"#23824A","warn":"#A15C00","banner":"#121A2E","banner-ink":"#E6EAF5"},
+    "light": {"paper":"#FFFFFF","panel":"#FFFFFF","ink":"#1B1C22","ink-2":"#555865","line":"#E2E5EC","accent":"#2152D6","accent-ink":"#FFFFFF","accent-soft":"#E2E9FC","stamp":"#D8483B","ok":"#23824A","warn":"#A15C00","banner":"#121A2E","banner-ink":"#E6EAF5"},
     "dark":  {"paper":"#0D1220","panel":"#151C2E","ink":"#E6EAF5","ink-2":"#A3ACC4","line":"#27304A","accent":"#7C9CFF","accent-ink":"#0A1230","accent-soft":"#1C2748","stamp":"#FF7A6B","ok":"#6CD08E","warn":"#F0B14A","banner":"#070A14","banner-ink":"#D7DCEA"},
     "img": {"img-ink":"#F5F7FF","img-ink-2":"#C9D2EA","img-shade":"#0B1020","img-accent":"#9DB4FF"}},
   "images": {

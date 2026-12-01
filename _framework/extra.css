@@ -26,3 +26,4 @@
 .dieline .lbl{fill:var(--ink);font:500 12px var(--f-mono)}
 .dieline .lbl2{fill:var(--ink-2);font:400 10px var(--f-mono)}
 .dieline .dim{stroke:var(--accent);stroke-width:1;fill:none}
+h2.h3{font-size:1.28rem;font-weight:600}
