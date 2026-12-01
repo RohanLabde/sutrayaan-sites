@@ -11,10 +11,10 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: image-led industrial site. Full-bleed dark product photography, condensed headings,
-   mono for every spec, short copy, and an engineering title-block footer. */
+/* Layout: clean and confident. White page, one typeface (Plus Jakarta Sans), one deep teal-green,
+   a split hero, a tolerance chart, a self-playing order window, hairline rows and a quiet demo note in the footer. */
 :root{
   --paper:#F1F3F2; --panel:#FFFFFF; --ink:#172024; --ink-2:#4B575D; --line:#CBD3D2;
   --accent:#0D6A61; --accent-ink:#FFFFFF; --accent-soft:#DDEDEA; --stamp:#B03A2E;
@@ -25,14 +25,6 @@
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
   --wrap:1180px; --r:6px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#101517; --panel:#172024; --ink:#E3E9E8; --ink-2:#A2AFB1; --line:#2B363A;
-  --accent:#43B4A6; --accent-ink:#06201C; --accent-soft:#16332F; --stamp:#E2705F;
-  --ok:#6CC283; --warn:#E3A43D; --banner:#05090A; --banner-ink:#CFD8D7; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#101517; --panel:#172024; --ink:#E3E9E8; --ink-2:#A2AFB1; --line:#2B363A;
-  --accent:#43B4A6; --accent-ink:#06201C; --accent-soft:#16332F; --stamp:#E2705F;
-  --ok:#6CC283; --warn:#E3A43D; --banner:#05090A; --banner-ink:#CFD8D7; color-scheme:dark}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -387,23 +379,144 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--accent-soft)}
 .lead:hover{border-color:var(--accent)}
 .pill.s-New::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:1px;animation:blink 1.6s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.reveal.below,.steps.below li::after,.drawing.below .dim{transform:none;opacity:1;stroke-dashoffset:0}.plant>img{transform:scale(1.05)}}
+
+/* ---------- Clean and confident (Land Early-inspired) ---------- */
+:root{--paper:#FFFFFF;--panel:#FFFFFF;--soft:#F5F8F7;--ink:#0F1A17;--ink-2:#56635E;--line:#E3E8E5;--accent:#0F5C52;--accent-2:#0B4840;--accent-ink:#FFFFFF;--accent-soft:#E6F1EE;--banner:#0F1A17;--banner-ink:#E8EFEC;--img-ink:#F4F7F6;--img-ink-2:#D4DEDB;--img-accent:#7FD3C3;
+  --f-display:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;--f-body:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;--f-mono:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;--r:14px;--wrap:1200px;color-scheme:light}
+body{background:#fff;font:400 17px/1.6 var(--f-body);font-feature-settings:"tnum"}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;letter-spacing:-.04em;line-height:1.02;font-stretch:normal;text-transform:none}
+h1{font-size:clamp(2.8rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,3.4vw,2.5rem);letter-spacing:-.035em;line-height:1.08}
+h3{font-size:1.15rem;letter-spacing:-.015em;line-height:1.3}
+.eyebrow{font:600 .9rem/1.2 var(--f-body);letter-spacing:0;text-transform:none;color:var(--accent)}
+.mono{font-family:var(--f-body);font-size:.95em}
+.small{font-size:.9rem}
+.btn{font:600 .98rem/1 var(--f-body);letter-spacing:0;text-transform:none;border-radius:999px;padding:14px 22px}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:none}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-primary::after,.btn-light::after,.btn-ghost::after{content:none!important}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid #D5DDD9}
+.btn-ghost:hover{border-color:var(--ink-2)}
+.btn-light{background:#fff;color:var(--ink);border:1px solid #fff}
+.btn-sm{padding:10px 16px;font-size:.9rem}
+header.site{background:rgba(255,255,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand b{font:700 1.15rem/1 var(--f-body);letter-spacing:-.03em;text-transform:none}
+.brand small{font:500 .78rem var(--f-body);letter-spacing:0;text-transform:none;color:var(--ink-2)}
+nav.main a{font:500 .95rem var(--f-body);letter-spacing:0;text-transform:none}
+nav.main a[aria-current="page"]:not(.btn){color:var(--accent)}
+section{padding-block:clamp(64px,9vw,112px)}
+section.alt{background:var(--soft)}
+.sec-head h2{max-width:20ch}
+.chip,.tag{font:600 .78rem var(--f-body);letter-spacing:0;text-transform:none;border-radius:999px}
+
+/* home */
+.le-hero{padding-block:clamp(56px,9vw,120px) clamp(28px,4vw,48px)}
+.le-hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:end}
+.le-hero h1{max-width:11ch;animation:leUp .9s cubic-bezier(.2,.8,.2,1) both}
+.le-hero-side{display:grid;gap:22px;padding-bottom:6px;animation:leUp .9s .15s cubic-bezier(.2,.8,.2,1) both}
+.le-hero-side>p:first-child{font-size:1.12rem;color:var(--ink-2)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+@keyframes leUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.le-hero .wrap{grid-template-columns:1fr}}
+
+.le-chart{padding-block:0 clamp(48px,7vw,88px)}
+.chart-box{position:relative;border-radius:20px;background:linear-gradient(90deg,rgba(242,181,68,.10),rgba(255,255,255,0) 30%);padding:28px 0 0;overflow:hidden}
+.chart-box svg{display:block;width:100%;height:clamp(180px,24vw,300px)}
+#bars rect{fill:#CBD5D1;transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+#bars rect.in{fill:#0F5C52}
+.chart-box.on #bars rect{transform:scaleY(1)}
+.band-lbl{position:absolute;left:19%;top:14px;display:grid;font-size:.85rem;line-height:1.35;padding-left:10px}
+.band-lbl span{color:var(--ink-2)}
+.axis{display:flex;justify-content:space-between;font-size:.8rem;color:var(--ink-2);padding:8px 0 0}
+#chartCap{margin-top:16px;max-width:70ch}
+.le-count{margin-top:14px;font-size:1rem}
+.le-count b{font-weight:700}
+
+.le-tour .tour{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,48px);background:linear-gradient(180deg,#fff,var(--soft))}
+.step-tag{display:inline-block;font-weight:600;font-size:.85rem;color:var(--accent);margin-bottom:12px}
+.tour-copy h2{font-size:clamp(1.8rem,3vw,2.3rem)}
+.tour-copy p{margin-top:12px}
+.tour-copy>*{transition:opacity .35s ease}
+.tour-copy.swap>*{opacity:0}
+.tour-win{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -40px rgba(15,26,23,.45)}
+.tw-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.pill{font-size:.78rem;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent);transition:background .3s}
+.tw-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.tw-row:last-child{border-bottom:0}
+.tw-row span{color:var(--ink-2)}
+.tw-row b{font-weight:600;text-align:right}
+.tour-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:16px;flex-wrap:wrap}
+.tour-steps{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.tour-steps button{font:600 .82rem var(--f-body);padding:7px 12px;border-radius:999px;border:0;cursor:pointer;background:var(--soft);color:var(--ink-2);transition:background .3s,color .3s}
+.tour-steps button.on{background:var(--accent);color:#fff}
+@media (max-width:860px){.le-tour .tour{grid-template-columns:1fr}}
+
+.le-h2{max-width:14ch}
+.le-steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.le-steps li{border-top:1px solid #CFD8D4;padding-top:24px;display:grid;gap:10px;align-content:start}
+.le-steps .n{width:34px;height:34px;border-radius:50%;border:1px solid #CFD8D4;display:grid;place-items:center;font-weight:600;font-size:.9rem;margin-top:-41px;background:#fff}
+.le-steps h3{font-size:1.4rem;letter-spacing:-.03em;margin-top:8px}
+@media (max-width:760px){.le-steps{grid-template-columns:1fr}}
+
+.le-tint{background:var(--accent-soft)}
+.le-split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.le-split>h2,.le-split>div>h2{max-width:13ch}
+@media (max-width:860px){.le-split{grid-template-columns:1fr}}
+.le-grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}
+.le-grid2>div{display:grid;gap:8px;align-content:start}
+.le-grid2 h3{font-size:1.3rem;letter-spacing:-.03em}
+@media (max-width:560px){.le-grid2{grid-template-columns:1fr}}
+.le-rows{border-top:1px solid var(--line)}
+.le-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:padding .3s}
+.le-row b{font-weight:600;font-size:1.15rem;letter-spacing:-.02em}
+.le-row:hover{padding-left:8px}
+@media (max-width:560px){.le-row{grid-template-columns:1fr;gap:6px}}
+
+.le-dark{background:#0E2B26;color:#E8EFEC}
+.le-dark h2{color:#fff}
+.le-dark p{color:#C4D4CF}
+.le-nums{display:flex;gap:40px;margin:30px 0;flex-wrap:wrap}
+.le-nums b{display:block;font:600 2.6rem/1 var(--f-display);letter-spacing:-.04em;color:#fff}
+.le-nums span{font-size:.9rem;color:#C4D4CF}
+.le-photo{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/3}
+.le-photo img{width:100%;height:100%;object-fit:cover}
+
+.le-faq{border-top:1px solid var(--line)}
+.le-faq details{border-bottom:1px solid var(--line)}
+.le-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:600;font-size:1.05rem}
+.le-faq summary::-webkit-details-marker{display:none}
+.le-faq summary::after{content:"+";font-weight:400;font-size:1.4rem;line-height:1;color:var(--ink-2);transition:transform .25s}
+.le-faq details[open] summary::after{transform:rotate(45deg)}
+.le-faq details p{padding:0 0 20px;color:var(--ink-2)}
+
+.cta-band{background:var(--accent);color:#fff}
+.cta-band h2{color:#fff}
+footer.site{background:var(--soft);border-top:1px solid var(--line)}
+footer.site .eyebrow{color:var(--ink-2)}
+.demo-note{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+.demo-note a{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){#bars rect{transform:none!important}.le-hero h1,.le-hero-side{animation:none}}
+.tb{border:0!important;padding:0!important;gap:28px}.tb>div{border:0!important;padding:0!important}.tb a{color:var(--ink)}
+.img-band.page-hero{background:#fff;color:var(--ink);border-bottom:1px solid var(--line);min-height:380px}
+.img-band.page-hero::after{content:none}
+.img-band.page-hero>img{inset:auto;top:32px;bottom:32px;right:max(16px,calc((100vw - 1200px)/2 + 16px));width:min(38%,460px);height:calc(100% - 64px);border-radius:22px;animation:leUp .9s .1s cubic-bezier(.2,.8,.2,1) both}
+.img-band.page-hero .wrap{padding-block:clamp(64px,9vw,112px)}
+.img-band.page-hero .wrap>*{max-width:min(56%,620px)}
+.img-band.page-hero h1{font-size:clamp(2.4rem,5vw,3.8rem)}
+.img-band.page-hero p{color:var(--ink-2)}
+.img-band.page-hero .eyebrow{color:var(--accent)}
+@media (max-width:760px){.img-band.page-hero{min-height:0;display:flex;flex-direction:column-reverse}.img-band.page-hero>img{position:static;width:auto;height:220px;margin:0 16px 24px}.img-band.page-hero .wrap>*{max-width:none}.img-band.page-hero .wrap{padding-block:48px 24px}}
 </style>
 </head>
 <body>
 
 
-<div class="demo" role="note">
-  <div class="wrap">
-    <span>DEMO SITE · Meru Precision is a fictional company · stock photos from Unsplash. Built by <a href="https://sutrayaan.com/" style="color:inherit;text-decoration:underline">Sutrayaan</a>, websites for manufacturers.</span>
-    <a href="#leads">Owner view: inquiry tracker →</a>
-  </div>
-</div>
 
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Meru Precision Components home">
       <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 29 L15 11 L19 20 L23 11 L31 29" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/><line x1="4" y1="33" x2="34" y2="33" stroke="currentColor" stroke-width="1" stroke-dasharray="3 2"/></svg>
-      <span><b>Meru Precision</b><small>CNC COMPONENTS · THANE</small></span>
+      <span><b>Meru Precision</b><small>CNC components, Thane</small></span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
     <nav class="main" id="mainNav" aria-label="Main">
@@ -419,117 +532,122 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--accent-soft)}
 <main>
 <!-- ================= HOME ================= -->
 <div class="view" id="v-home">
-  <div class="img-band hero">
-    <img src="https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=1024&q=70 1024w, https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" alt="Steel rod being turned on a CNC lathe" width="1600" height="1067" fetchpriority="high">
+  <section class="le-hero">
     <div class="wrap">
-      <span class="eyebrow">Precision engineering · Thane, India</span>
       <h1>CNC components, made to ±0.005&nbsp;mm.</h1>
-      <p>Shafts, flanges, fittings and housings for automotive, pump and machinery OEMs.</p>
-      <div class="row">
-        <a class="btn btn-primary" href="#quote">Send a drawing</a>
-        <a class="btn btn-light" href="#capabilities">Our capabilities</a>
-      </div>
-      <div class="badges"><span>Quote in 48 hours</span><span>IATF 16949</span><span>Exports to 9 countries</span></div>
-    </div>
-  </div>
-
-  <div class="stats" aria-label="Company at a glance">
-    <div class="wrap">
-      <div><b>22 yrs</b><span>since 2004</span></div>
-      <div><b>34</b><span>CNC machines</span></div>
-      <div><b>1.2 lakh</b><span>parts a month</span></div>
-      <div><b>60+</b><span>OEM customers</span></div>
-      <div><b>99.6%</b><span>on-time delivery</span></div>
-    </div>
-  </div>
-
-  <div class="marquee" aria-label="Export markets">
-    <div class="wrap" style="display:flex;align-items:center;gap:20px;width:100%">
-      <span class="lbl">Exporting to</span>
-      <div class="viewport"><div class="track" aria-hidden="false">
-        <span>Germany</span><span>Italy</span><span>United Kingdom</span><span>USA</span><span>UAE</span><span>Saudi Arabia</span><span>Turkey</span><span>Thailand</span><span>South Africa</span>
-        <span aria-hidden="true">Germany</span><span aria-hidden="true">Italy</span><span aria-hidden="true">United Kingdom</span><span aria-hidden="true">USA</span><span aria-hidden="true">UAE</span><span aria-hidden="true">Saudi Arabia</span><span aria-hidden="true">Turkey</span><span aria-hidden="true">Thailand</span><span aria-hidden="true">South Africa</span>
-      </div></div>
-    </div>
-  </div>
-
-  <section>
-    <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">What we make</span><h2>Three core capabilities.</h2></div>
-      <div class="grid-3">
-        <a class="pcard" href="#capabilities">
-          <img src="https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=1024&q=70 1024w, https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1666618090858-fbcee636bd3e?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="CNC turning centre machining a shaft" loading="lazy" width="1600" height="1067">
-          <div class="body"><h3>CNC turned parts</h3><span class="muted">Shafts, pins, bushes and sleeves.</span><div class="chips"><span class="chip">Ø4–320 mm</span><span class="chip">±0.005 mm</span></div></div>
-        </a>
-        <a class="pcard" href="#capabilities">
-          <img src="https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=1024&q=70 1024w, https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="Precision-milled steel part on engineering drawings" loading="lazy" width="1600" height="1067">
-          <div class="body"><h3>VMC / HMC milled parts</h3><span class="muted">Flanges, manifolds, housings and brackets.</span><div class="chips"><span class="chip">1000 × 500 mm</span><span class="chip">4-axis</span></div></div>
-        </a>
-        <a class="pcard" href="#capabilities">
-          <img src="https://images.unsplash.com/photo-1780034766267-cf76b8484212?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1780034766267-cf76b8484212?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1780034766267-cf76b8484212?auto=format&fit=crop&w=1024&q=70 1024w, https://images.unsplash.com/photo-1780034766267-cf76b8484212?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1780034766267-cf76b8484212?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="Machined fittings and threaded components" loading="lazy" width="1600" height="1067">
-          <div class="body"><h3>Hydraulic fittings</h3><span class="muted">Adaptors and connectors in brass and steel.</span><div class="chips"><span class="chip">BSP · NPT · M</span><span class="chip">Leak tested</span></div></div>
-        </a>
+      <div class="le-hero-side">
+        <p>Shafts, flanges, fittings and housings for automotive, pump and machinery OEMs. Send a drawing and get a price, lead time and engineering notes within 48 hours.</p>
+        <div class="row"><a class="btn btn-primary" href="#quote">Send a drawing</a><a class="btn btn-ghost" href="#capabilities">Our capabilities</a></div>
+        <p class="small muted">IATF 16949 certified. NDA on request. Exports to 9 countries.</p>
       </div>
     </div>
   </section>
 
-  <section class="alt">
+  <section class="le-chart" aria-labelledby="chartCap">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Industries</span><h2>Trusted by OEMs in five sectors.</h2></div>
-      <div class="ind">
-        <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22l3-8h20l3 8v5H4z"/><circle cx="10" cy="27" r="3"/><circle cx="24" cy="27" r="3"/></svg><b>Automotive &amp; EV</b></div>
-        <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="17" cy="17" r="12"/><path d="M17 5c4 6 4 18 0 24M5 17c6-4 18-4 24 0"/></svg><b>Pumps &amp; valves</b></div>
-        <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="12" width="20" height="10"/><path d="M24 17h6M8 12V7h12v5"/></svg><b>Hydraulics</b></div>
-        <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="17" cy="17" r="5"/><path d="M17 3v5M17 26v5M3 17h5M26 17h5M7 7l3.5 3.5M23.5 23.5L27 27M27 7l-3.5 3.5M10.5 23.5L7 27"/></svg><b>Machinery</b></div>
-        <div><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 4s9 10 9 16a9 9 0 0 1-18 0c0-6 9-16 9-16z"/></svg><b>Oil &amp; gas</b></div>
+      <div class="chart-box">
+        <svg id="tolChart" viewBox="0 0 1100 300" preserveAspectRatio="none" role="img" aria-label="Bar chart of final-inspection readings for one batch. All readings fall inside the plus or minus 0.005 millimetre tolerance band.">
+          <defs><linearGradient id="bandG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E6F1EE" stop-opacity=".9"/><stop offset="1" stop-color="#E6F1EE" stop-opacity=".35"/></linearGradient></defs>
+          <rect x="207" y="20" width="686" height="250" fill="url(#bandG)"/>
+          <line x1="207" y1="20" x2="207" y2="270" stroke="#0F5C52" stroke-dasharray="4 4"/><line x1="893" y1="20" x2="893" y2="270" stroke="#0F5C52" stroke-dasharray="4 4"/>
+          <g id="bars"></g>
+          <line x1="0" y1="270" x2="1100" y2="270" stroke="#C9D2CE"/>
+        </svg>
+        <div class="band-lbl"><b>Tolerance band</b><span>±0.005 mm on Ø104 H7</span></div>
+        <div class="axis"><span>−0.008 mm</span><span>−0.005</span><span>0</span><span>+0.005</span><span>+0.008 mm</span></div>
       </div>
+      <p class="small muted" id="chartCap">An illustration of final-inspection readings for one batch of 500 shafts: each bar is how many parts measured at that size. Every reading sits inside the tolerance band, and the CMM report ships with the batch.</p>
+      <p class="le-count"><b>1.2 lakh</b> parts a month, from <b>34</b> CNC machines, <b>99.6%</b> on time.</p>
     </div>
   </section>
 
-  <div class="img-band plant">
-    <img src="https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=1024&q=70 1024w, https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="CNC machining centres on a bright shop floor" loading="lazy" width="1600" height="1067">
+  <section class="le-tour">
     <div class="wrap">
-      <span class="eyebrow">Inside the plant</span>
-      <h2>18,000 sq ft. Two shifts. One standard.</h2>
-      <div class="nums">
-        <div><b>16</b><span>turning centres</span></div>
-        <div><b>11</b><span>machining centres</span></div>
-        <div><b>2</b><span>CMMs</span></div>
-      </div>
-      <div><a class="btn btn-light" href="#quality">Tour the plant</a></div>
-    </div>
-  </div>
-
-  <section>
-    <div class="wrap split">
-      <figure class="media" style="margin:0"><img src="https://images.unsplash.com/photo-1638875729378-e2221f0ec7bd?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1638875729378-e2221f0ec7bd?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1638875729378-e2221f0ec7bd?auto=format&fit=crop&w=1024&q=70 1024w, https://images.unsplash.com/photo-1638875729378-e2221f0ec7bd?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1638875729378-e2221f0ec7bd?auto=format&fit=crop&w=2000&q=70 2000w" sizes="(max-width:900px) 100vw, 50vw" alt="Inspector checking a machined flange with a gauge" loading="lazy" width="1600" height="1067"><figcaption>CMM inspection · 1.9 µm</figcaption></figure>
-      <div style="display:grid;gap:22px">
-        <div class="sec-head" style="margin:0"><span class="eyebrow">Quality</span><h2>Every batch measured. Every report shipped.</h2></div>
-        <ul class="ticks">
-          <li>CMM report with every dispatch</li>
-          <li>PPAP Level 3 and APQP for automotive</li>
-          <li>Material certificates to EN 10204 3.1</li>
-        </ul>
-        <div class="certs">
-          <div class="stamp">IATF<br>16949</div><div class="stamp">ISO<br>9001</div><div class="stamp">ISO<br>14001</div><div class="stamp">ZED<br>GOLD</div>
+      <div class="tour">
+        <div class="tour-copy">
+          <span class="step-tag" id="tourTag">01 · Received</span>
+          <h2 id="tourH">Your drawing, logged the minute it lands.</h2>
+          <p class="muted" id="tourP">Every request gets a reference number and an engineer. You hear back the same day.</p>
+        </div>
+        <div class="tour-win" aria-live="polite">
+          <div class="tw-top"><b>Order MPC-2611-104</b><span class="pill" id="tourPill">Received</span></div>
+          <div class="tw-row"><span>Part</span><b>Drive shaft, EN19</b></div>
+          <div class="tw-row"><span>Quantity</span><b>2,000 pcs a batch</b></div>
+          <div class="tw-row"><span>Critical size</span><b>Ø104 H7, ±0.005 mm</b></div>
+          <div class="tw-row"><span id="tourKey">Drawing</span><b id="tourVal">DS-104_rev3.pdf attached</b></div>
         </div>
       </div>
+      <div class="tour-bar">
+        <ol class="tour-steps" id="tourSteps"><li><button type="button" class="on" aria-current="step">Received</button></li><li><button type="button">Reviewed</button></li><li><button type="button">Quoted</button></li><li><button type="button">Machined</button></li><li><button type="button">Inspected</button></li><li><button type="button">Dispatched</button></li></ol>
+        <button class="btn btn-ghost btn-sm" type="button" id="tourPause" aria-pressed="false">Pause</button>
+      </div>
+      <p class="small muted" style="margin-top:12px">One order, from drawing to dispatch. Example order.</p>
     </div>
   </section>
 
-  <section class="alt">
+  <section>
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">How it works</span><h2>Drawing to dispatch in four steps.</h2></div>
-      <ol class="steps">
-        <li><b>Send your drawing</b><span>PDF, STEP or DWG. NDA on request.</span></li>
-        <li><b>Quote in 48 hours</b><span>Price, lead time and engineering notes.</span></li>
-        <li><b>First article</b><span>Samples with a full report in 2–3 weeks.</span></li>
-        <li><b>Production</b><span>Batches ship in 4–6 weeks.</span></li>
+      <h2 class="le-h2">Send a drawing once.<br>We handle the rest.</h2>
+      <ol class="le-steps">
+        <li><span class="n">1</span><h3>Send your drawing</h3><p class="muted">PDF, STEP or DWG, through the quote form or by email. NDA on request.</p></li>
+        <li><span class="n">2</span><h3>Quote in 48 hours</h3><p class="muted">Price, lead time and engineering notes on anything that could be made better or cheaper.</p></li>
+        <li><span class="n">3</span><h3>First article, then production</h3><p class="muted">Samples with a full report in 2–3 weeks. Batches ship in 4–6 weeks.</p></li>
       </ol>
+      <div style="margin-top:34px"><a class="btn btn-primary" href="#quote">Send a drawing</a></div>
     </div>
   </section>
 
-  <div class="cta-band"><div class="wrap"><h2>Have a drawing? Get a quote in 48 hours.</h2><a class="btn" href="#quote">Send a drawing</a></div></div>
+  <section class="le-tint">
+    <div class="wrap le-split">
+      <div><h2>Nothing ships that we haven't measured.</h2><p class="muted" style="margin-top:16px">Every batch is checked on our CMMs before it leaves Thane, and the report travels with it. <a href="#quality">How we inspect</a></p></div>
+      <div class="le-grid2">
+        <div><h3>Every batch measured</h3><p class="muted">A CMM report with every dispatch, at 1.9 µm accuracy.</p></div>
+        <div><h3>Built for automotive</h3><p class="muted">PPAP Level 3 and APQP for OEM programmes.</p></div>
+        <div><h3>Traceable material</h3><p class="muted">Material certificates to EN 10204 3.1 for every heat.</p></div>
+        <div><h3>Certified systems</h3><p class="muted">IATF 16949, ISO 9001 and ISO 14001.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap le-split">
+      <h2>Everything between your drawing and your dock.</h2>
+      <div class="le-rows">
+        <a class="le-row" href="#capabilities"><b>CNC turned parts</b><span class="muted">Shafts, pins, bushes and sleeves, Ø4–320 mm, held to ±0.005 mm.</span></a>
+        <a class="le-row" href="#capabilities"><b>VMC and HMC milled parts</b><span class="muted">Flanges, manifolds, housings and brackets, up to 1000 × 500 mm, 4-axis.</span></a>
+        <a class="le-row" href="#capabilities"><b>Hydraulic fittings</b><span class="muted">Adaptors and connectors in brass and steel, BSP, NPT and metric, leak tested.</span></a>
+        <a class="le-row" href="#capabilities"><b>Cylindrical grinding</b><span class="muted">Ø10–200 mm, to ±0.003 mm and Ra 0.2.</span></a>
+        <a class="le-row" href="#quality"><b>Inspection and reports</b><span class="muted">CMM, contour and roughness testing, with reports shipped in the box.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="le-dark">
+    <div class="wrap le-split">
+      <div>
+        <h2>18,000 sq ft. Two shifts. One standard.</h2>
+        <p style="margin-top:16px">Our plant in Thane runs turning, milling, grinding and inspection under one roof, for OEMs in automotive, pumps, hydraulics, machinery and oil and gas.</p>
+        <div class="le-nums"><div><b>16</b><span>turning centres</span></div><div><b>11</b><span>machining centres</span></div><div><b>2</b><span>CMMs</span></div></div>
+        <a class="btn btn-light" href="#quality">Tour the plant</a>
+      </div>
+      <figure class="le-photo"><img src="https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1787039467622-ddec5c24320c?auto=format&fit=crop&w=1200&q=70 1200w" sizes="(max-width:900px) 100vw, 50vw" alt="CNC machining centres on a bright shop floor" loading="lazy" width="1200" height="800"></figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap le-split">
+      <div><h2>Questions, answered.</h2><p class="muted" style="margin-top:14px">Anything else, <a href="#quote">ask us</a> with your drawing.</p></div>
+      <div class="le-faq">
+        <details><summary>What files can I send?</summary><p>PDF, STEP, IGES, DWG or DXF, plus photos of a sample. We sign your NDA before you share drawings if you ask.</p></details>
+        <details><summary>How fast will I get a quote?</summary><p>Within 48 hours for most parts, with price, lead time and engineering notes.</p></details>
+        <details><summary>How long do samples and production take?</summary><p>First-article samples with a full report in 2–3 weeks. Production batches ship in 4–6 weeks.</p></details>
+        <details><summary>What tolerances can you hold?</summary><p>±0.005 mm on CNC turning and ±0.003 mm on cylindrical grinding, with CMM reports to prove it.</p></details>
+        <details><summary>Do you export?</summary><p>Yes, to 9 countries including Germany, Italy, the UK, the USA and the UAE.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band"><div class="wrap"><h2>Have a drawing? Get a quote in 48 hours.</h2><a class="btn btn-light" href="#quote">Send a drawing</a></div></div>
 </div>
 
 <!-- ================= CAPABILITIES ================= -->
@@ -822,12 +940,12 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--accent-soft)}
 <footer class="site">
   <div class="wrap" style="padding-block:28px">
     <div class="tb">
-      <div><b style="font:760 1.1rem var(--f-display);font-stretch:80%;text-transform:uppercase">Meru Precision Components</b><span class="muted">CNC components for OEMs since 2004. Thane, Maharashtra.</span></div>
+      <div><b style="font:700 1.1rem var(--f-body);letter-spacing:-.02em">Meru Precision Components</b><span class="muted">CNC components for OEMs since 2004. Thane, Maharashtra.</span></div>
       <div><span class="eyebrow">Company</span><a href="#capabilities">Capabilities</a><a href="#quality">Quality &amp; plant</a><a href="#about">About &amp; careers</a></div>
       <div><span class="eyebrow">Buyers</span><a href="#quote">Get a quote</a><a href="#quote" data-prefill="docs">Vendor documents</a></div>
       <div><span class="eyebrow">Certified</span><span class="mono">IATF 16949:2016</span><span class="mono">ISO 9001:2015</span><span class="mono">ISO 14001:2015</span></div>
     </div>
-    <div class="tb-bottom"><span>DWG. NO. MPC-WEB-001 · REV D</span><span>Demo website by <a href="https://sutrayaan.com/" style="color:inherit">Sutrayaan</a> · fictional company · <a href="#leads" style="color:inherit">owner view</a></span></div>
+    <p class="demo-note"><span>This is a demo website built by <a href="https://sutrayaan.com/">Sutrayaan</a>. Meru Precision is a fictional company, and the photos are stock images from Unsplash.</span><a href="#leads">Owner view: see the inquiry tracker</a></p>
   </div>
 </footer>
 
@@ -1043,6 +1161,39 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--accent-soft)}
   }
   addEventListener("hashchange",()=>requestAnimationFrame(arm));
   requestAnimationFrame(arm);
+})();
+</script>
+
+<script>
+(function(){
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // tolerance chart: a bell of readings, all inside the band
+  const g=document.getElementById("bars"), box=document.querySelector(".chart-box");
+  if(g){const n=110,w=1100/n; let s="";
+    for(let i=0;i<n;i++){const x=-0.008+0.016*(i+.5)/n; const h=Math.exp(-Math.pow((x-0.0004)/0.0017,2)/2)*230*(0.85+0.15*Math.abs(Math.sin(i*1.7)));
+      if(h<2) continue; const inb=Math.abs(x)<=0.005; s+=`<rect x="${(i*w+1).toFixed(1)}" y="${(270-h).toFixed(1)}" width="${(w-2.4).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5"${inb?' class="in"':''} style="transition-delay:${(i*6)}ms"/>`;}
+    g.innerHTML=s;
+    if(reduce||!("IntersectionObserver" in window)) box.classList.add("on");
+    else new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){box.classList.add("on");o.disconnect()}}),{threshold:.3}).observe(box);
+  }
+  // step window: one order from drawing to dispatch
+  const T=[["Received","Your drawing, logged the minute it lands.","Every request gets a reference number and an engineer. You hear back the same day.","Drawing","DS-104_rev3.pdf attached"],
+    ["Reviewed","An engineer reads every dimension.","We flag tolerances, finishes or materials that drive cost, before we price anything.","Engineering note","Undercut R0.4 suggested, saves one setup"],
+    ["Quoted","A clear quote within 48 hours.","Price, lead time and notes in one document, ready for your purchase team.","Lead time","Samples 2–3 weeks, batches 4–6 weeks"],
+    ["Machined","Turned and ground to the drawing.","CNC turning and cylindrical grinding, with in-process checks on every shift.","Process","CNC turning, then cylindrical grinding"],
+    ["Inspected","Measured on the CMM before it leaves.","Every batch gets a CMM report, at 1.9 µm accuracy.","Inspection","CMM report, all sizes in tolerance"],
+    ["Dispatched","Packed, documented and on its way.","The report and material certificates travel with the batch.","Documents","CMM report and EN 10204 3.1 certificate"]];
+  const steps=[...document.querySelectorAll("#tourSteps button")], copy=document.querySelector(".tour-copy"), btn=document.getElementById("tourPause");
+  if(steps.length){let i=0,paused=reduce,t;
+    const set=k=>{i=k;steps.forEach((li,j)=>{li.classList.toggle("on",j===i);if(j===i)li.setAttribute("aria-current","step");else li.removeAttribute("aria-current")});copy.classList.add("swap");
+      setTimeout(()=>{const d=T[i];document.getElementById("tourTag").textContent=String(i+1).padStart(2,"0")+" · "+d[0];document.getElementById("tourH").textContent=d[1];document.getElementById("tourP").textContent=d[2];
+        document.getElementById("tourPill").textContent=d[0];document.getElementById("tourKey").textContent=d[3];document.getElementById("tourVal").textContent=d[4];copy.classList.remove("swap");},reduce?0:300);};
+    const tick=()=>{if(!paused) set((i+1)%T.length)};
+    t=setInterval(tick,3600);
+    steps.forEach((li,j)=>li.addEventListener("click",()=>{paused=true;btn.textContent="Play";btn.setAttribute("aria-pressed","true");set(j)}));
+    btn.addEventListener("click",()=>{paused=!paused;btn.textContent=paused?"Play":"Pause";btn.setAttribute("aria-pressed",String(paused))});
+    if(reduce){btn.textContent="Play";btn.setAttribute("aria-pressed","true")}
+  }
 })();
 </script>
 

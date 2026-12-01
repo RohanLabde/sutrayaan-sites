@@ -47,12 +47,13 @@ def token_block(s):
 
 
 def load_base():
-    meru = (ROOT / "meru" / "index.html").read_text()
-    css = meru[meru.index("<style>") + 7: meru.index("</style>")]
+    # Shared design system for the framework demos (copied from the original Meru page).
+    # Meru is now hand-built with its own design, so it is no longer the source.
+    css = (FW / "base.css").read_text()
     a, b = css.index(":root{"), css.index("*{box-sizing")
     css_rest = css[b:]
     css_head = css[:a]
-    motion = re.findall(r"<script>(.*?)</script>", meru, re.S)[-1]
+    motion = (FW / "motion.js").read_text()
     return css_head, css_rest, motion
 
 

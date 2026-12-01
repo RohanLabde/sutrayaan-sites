@@ -25,7 +25,7 @@ _framework/
   sites/<name>.py    one file per company: content, colours, fonts, photos, form fields
 ```
 
-The design system (layout CSS and motion) is read from `meru/index.html`, so fixes there flow to every site on the next build.
+The shared design system lives in `_framework/base.css` and `_framework/motion.js`, so fixes there flow to every framework site on the next build. Meru is hand-built with its own design.
 
 **New site:** copy a file in `_framework/sites/`, change the content, run `python3 _framework/build.py <name>`, commit, then create a Render static site with publish directory `<name>`.
 
