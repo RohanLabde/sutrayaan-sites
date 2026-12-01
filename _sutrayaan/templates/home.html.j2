@@ -1,87 +1,88 @@
 {% extends "base.html.j2" %}
 {% import "macros.j2" as M %}
 {% block content %}
-  <section class="hh">
-    <img class="bg" src="https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1666634157070-6fd830fb5672?auto=format&fit=crop&w=2400&q=65 2400w" sizes="100vw" alt="A CNC insert cutting a steel shaft" fetchpriority="high" width="1600" height="1024">
+  <section class="ih">
     <div class="wrap">
-      <h1>Websites for manufacturers, built to bring in enquiries.</h1>
-      <div class="rule" aria-hidden="true"></div>
-      <div class="meta"><i aria-hidden="true"></i>Websites and enquiry tracking for factories in Mumbai, Thane and Pune</div>
-      <div class="acts"><a class="btn btn-light" href="/work/">See the four demos</a><a class="btn btn-ghost" href="/audit/">Free website audit</a></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="zig" id="zig">
-        <svg class="zline" aria-hidden="true"><path class="dr" pathLength="1" d="" fill="none" stroke="var(--saffron)" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg>
-        <div class="z z1">
-          <svg width="150" height="76" viewBox="0 0 150 76" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><circle class="dr" pathLength="1" cx="38" cy="38" r="33"/><circle class="dr" pathLength="1" cx="60" cy="38" r="33" style="animation-delay:.2s"/><circle class="dr" pathLength="1" cx="82" cy="38" r="33" style="animation-delay:.4s"/></g></svg>
-          <p>Written in your buyers' language: machine lists, tolerances, grades and COAs, after one plant visit.</p>
-        </div>
-        <div class="z z2">
-          <svg width="116" height="76" viewBox="0 0 116 76" aria-hidden="true"><g class="sp" fill="none" stroke="currentColor" stroke-width="1.2"><ellipse class="dr" pathLength="1" cx="58" cy="38" rx="13" ry="34"/><ellipse class="dr" pathLength="1" cx="58" cy="38" rx="25" ry="34" style="animation-delay:.2s"/><ellipse class="dr" pathLength="1" cx="58" cy="38" rx="37" ry="34" style="animation-delay:.4s"/><ellipse class="dr" pathLength="1" cx="58" cy="38" rx="49" ry="34" style="animation-delay:.6s"/></g></svg>
-          <p>Every enquiry lands in your tracker and on your phone, with its status from new to won.</p>
-        </div>
-        <div class="z z3">
-          <svg width="90" height="80" viewBox="0 0 90 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect class="dr" pathLength="1" x="14" y="10" width="56" height="56" transform="rotate(-8 42 38)"/><rect class="dr" pathLength="1" x="20" y="14" width="56" height="56" transform="rotate(6 48 42)" style="animation-delay:.25s"/><rect class="dr" pathLength="1" x="10" y="16" width="56" height="56" transform="rotate(18 38 44)" style="animation-delay:.5s"/></g></svg>
-          <p>Your domain, site and data are registered in your company's name. A fixed quote before we start.</p>
-        </div>
-        <div class="z z4">
-          <svg width="80" height="80" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect class="dr" pathLength="1" x="4" y="4" width="72" height="72"/><circle class="dr" pathLength="1" cx="40" cy="40" r="26" style="animation-delay:.3s"/></g></svg>
-          <p>Live in two to three weeks, with your Google Business Profile set up.</p>
-        </div>
-        <div class="zt">
-          {{ M.eyebrow("Why Sutrayaan") }}
-          <h2 style="margin-top:16px">One thread, from the buyer's first search to your won order.</h2>
-          <p>Sutra means thread. We connect what your factory makes to the people who need to buy it, and keep every enquiry from slipping away.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="steel">
-    <div class="wrap proof">
-      <div class="shot"><img src="/assets/media/meru-phone.jpg" alt="The Meru Precision demo site on a phone" width="660" height="1415" loading="lazy"></div>
       <div>
-        {{ M.eyebrow("From a sample audit, fictional machine shop") }}
-        <blockquote>“Engineers send drawings. With only an email address, many never write, and the ones who do wait days for a reply.”</blockquote>
-        <div class="ticks"><span>► Quote form ► with drawing upload</span><span>► Reply time ► tracked per enquiry</span><span>► Owner ► sees every request</span></div>
-        <p style="margin-top:28px"><a href="/audit/sample/">Read the full sample audit</a></p>
+        <span class="badge">For CNC shops, moulders, chemical and box makers</span>
+        <h1>More enquiries for your factory. Tracked, answered, won.</h1>
+        <p class="lede">We build websites that speak your buyers' language, and an enquiry tracker so no request gets lost. You stay focused on the shop floor.</p>
+        <div class="acts"><a class="btn btn-primary" href="/audit/">Get a free website audit</a><a class="btn btn-ghost" href="/work/">See our work</a></div>
+        <ul class="ticks"><li>Audit in 24 hours</li><li>You own your domain</li><li>Websites from ₹30,000</li></ul>
+      </div>
+      <div class="scene">
+        <svg viewBox="0 0 520 520" role="img" aria-label="Illustration: a factory with a sawtooth roof, a buyer with a phone, and an enquiry flying to the factory owner">
+          <rect x="20" y="30" width="480" height="470" rx="40" fill="#E4EFE6"/>
+          <circle class="sun" cx="410" cy="110" r="38" fill="#F2B544"/>
+          <path d="M60 300 L60 210 L120 170 L120 210 L180 170 L180 210 L240 170 L240 300 Z" fill="#2D6446"/>
+          <rect x="88" y="240" width="26" height="30" rx="4" fill="#C8DCCB"/><rect x="136" y="240" width="26" height="30" rx="4" fill="#C8DCCB"/><rect x="184" y="240" width="26" height="30" rx="4" fill="#F2B544"/>
+          <rect x="200" y="120" width="16" height="60" fill="#1F4A33"/>
+          <g class="bob"><circle cx="330" cy="250" r="26" fill="#E8906B"/><rect x="296" y="282" width="68" height="108" rx="34" fill="#E8906B"/><rect x="346" y="300" width="24" height="40" rx="5" fill="#1E2622" transform="rotate(-14 358 320)"/><rect x="350" y="305" width="16" height="28" rx="2" fill="#A3C6DE" transform="rotate(-14 358 320)"/></g>
+          <g class="bob2"><circle cx="160" cy="350" r="24" fill="#1F4A33"/><rect x="128" y="380" width="64" height="90" rx="32" fill="#1F4A33"/></g>
+          <rect x="40" y="440" width="440" height="16" rx="8" fill="#fff"/>
+          <rect x="80" y="456" width="10" height="44" fill="#D8CDBA"/><rect x="430" y="456" width="10" height="44" fill="#D8CDBA"/>
+          <g class="fly"><rect x="250" y="270" width="64" height="44" rx="10" fill="#fff"/><path d="M262 284h40M262 294h28M262 304h34" stroke="#2D6446" stroke-width="3" stroke-linecap="round"/></g>
+        </svg>
+        <div class="fcard" aria-label="Example enquiry card">
+          <div class="top"><div class="who"><span class="av" aria-hidden="true">PM</span><div><b>Pump maker, Pune</b><small>RFQ-105, just now</small></div></div><span class="st" id="fStatus" data-s="0">New</span></div>
+          <div class="msg">Impeller shaft, SS410, 3,000 pcs. Drawing attached.</div>
+          <div class="ok"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="#2D6446"/><path d="M4.5 8l2.3 2.3 4.7-5" fill="none" stroke="#fff" stroke-width="1.8"/></svg>In your tracker and on your phone</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="split" id="services">
-    <div class="side">
-      <div class="top">
-        <div>{{ M.eyebrow("Services") }}<h2 style="margin-top:14px">Start simple.<br>Grow from there.</h2></div>
-        <a class="btn btn-ghost btn-sm" href="/services/">All services</a>
+  <section style="padding-top:0">
+    <div class="wide"><div class="panel sand two-col">
+      <div>{{ M.eyebrow("The problem") }}<h2 style="margin-top:14px">Most factory websites lose enquiries quietly.</h2></div>
+      <div class="icards">
+        <div class="icard lift"><span class="ic a"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="#8F4325" stroke-width="2"/><path d="M13.5 13.5L18 18" stroke="#8F4325" stroke-width="2"/></svg></span><div><h3>Buyers can't find what you make</h3><p>Without capabilities, materials and certifications on the page, they move to the next supplier.</p></div></div>
+        <div class="icard lift"><span class="ic s"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2" fill="none" stroke="#7A4F00" stroke-width="2"/><path d="M2 6l8 5 8-5" fill="none" stroke="#7A4F00" stroke-width="2"/></svg></span><div><h3>Enquiries wait in an inbox</h3><p>Requests sit on someone's phone or email, and replies take days. Buyers often go with whoever replies first.</p></div></div>
+        <div class="icard lift"><span class="ic k"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16V10M8 16V6M13 16V9M18 16V4" stroke="#1F5878" stroke-width="2.4" stroke-linecap="round"/></svg></span><div><h3>Nobody knows the numbers</h3><p>How many enquiries came in last month? Which were won? Without tracking, nobody can say.</p></div></div>
       </div>
-      <div class="cards">
-        <div class="c"><b>Website</b><span class="pr">From ₹30,000</span><p>6 to 8 pages, a quote form with drawing upload, ready in 2 to 3 weeks.</p><a class="btn btn-ghost btn-sm" href="/services/">See what's included</a></div>
-        <div class="c"><b>Enquiry tracker</b><span class="pr">Included with every website</span><p>Every request in a Google Sheet, with an instant email alert.</p><a class="btn btn-ghost btn-sm" href="/work/">Try it on a demo</a></div>
-        <div class="c"><b>Monthly care</b><span class="pr">₹3,000 a month</span><p>Updates, backups and a monthly enquiry report.</p><a class="btn btn-ghost btn-sm" href="/services/">See the details</a></div>
-        <div class="c"><b>CRM setup</b><span class="pr">From ₹20,000</span><p>Zoho Bigin set up for how your factory sells.</p><a class="btn btn-ghost btn-sm" href="/crm-for-manufacturers/">How it works</a></div>
-      </div>
-    </div>
-    <div class="photo"><img src="https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=1000&q=70" srcset="https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=700&q=70 700w, https://images.unsplash.com/photo-1769147339214-076740872485?auto=format&fit=crop&w=1200&q=70 1200w" sizes="(max-width:920px) 100vw, 50vw" alt="Machined flanges on engineering drawings" loading="lazy" width="1000" height="1280"></div>
+    </div></div>
   </section>
 
-  <section class="deep" id="work">
+  <section id="process" style="padding-top:0">
     <div class="wrap">
-      <div class="top" style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap"><div>{{ M.eyebrow("Our work") }}<h2 style="margin-top:14px">Four demos, one per trade.</h2></div><span class="eyebrow">Fictional companies, working forms</span></div>
-      <div class="drows">
-        <a class="drow" href="https://meru.sutrayaan.com/"><span class="nm">Meru Precision</span><img src="/assets/media/thumb-meru.jpg" alt="" width="56" height="56" loading="lazy"><span class="m">► CNC machining, Thane</span><span class="m">► Tolerance tables, drawing upload</span><span class="pill">Open demo</span></a>
-        <a class="drow" href="https://polyvasa.sutrayaan.com/"><span class="nm">Polyvasa</span><img src="/assets/media/thumb-polyvasa.jpg" alt="" width="56" height="56" loading="lazy"><span class="m">► Injection moulding, Vasai</span><span class="m">► Press range, new-mould quotes</span><span class="pill">Open demo</span></a>
-        <a class="drow" href="https://orvella.sutrayaan.com/"><span class="nm">Orvella</span><img src="/assets/media/thumb-orvella.jpg" alt="" width="56" height="56" loading="lazy"><span class="m">► Fine chemicals, Taloja</span><span class="m">► CAS catalogue, COA, SDS requests</span><span class="pill">Open demo</span></a>
-        <a class="drow" href="https://boxworks.sutrayaan.com/"><span class="nm">Bhiwandi Boxworks</span><img src="/assets/media/thumb-boxworks.jpg" alt="" width="56" height="56" loading="lazy"><span class="m">► Corrugated boxes, Bhiwandi</span><span class="m">► Box styles, ply, dielines</span><span class="pill">Open demo</span></a>
-      </div>
-      <p style="margin-top:28px"><a href="/work/" style="color:var(--deep-ink)">How each demo works</a></p>
+      <div class="sec-head">{{ M.eyebrow("How it works") }}<h2>From a free audit to enquiries in your tracker, in four steps.</h2></div>
+      <ol class="steps" id="steps">
+        <li><b>Free audit</b><span>We review your current site and send three fixes within 24 hours.</span></li>
+        <li><b>Plant visit</b><span>One visit to understand your products and take photos.</span></li>
+        <li><b>Build</b><span>Your site is ready to review in 2 to 3 weeks.</span></li>
+        <li><b>Launch and track</b><span>Enquiries start arriving in your tracker, each with a status.</span></li>
+      </ol>
+      <p class="muted" style="margin-top:22px">Your time needed: about 3 hours in total.</p>
     </div>
   </section>
 
-  <section id="faq">
+  <section id="services" style="padding-top:0">
+    <div class="wide"><div class="panel sage">
+      <div class="head-row"><div>{{ M.eyebrow("What you get") }}<h2 style="margin-top:14px">Clear packages. Fixed quotes.</h2></div><p>Start with a website and the tracker. Move up to a CRM when your team outgrows the sheet.</p></div>
+      <div class="packs-i">
+        <a class="pk lift" href="/services/"><h3>Website</h3><div class="amt">₹30,000 <small>onwards</small></div><p>6–8 pages, a quote form with drawing upload, works on every phone. Ready in 2–3 weeks.</p></a>
+        <a class="pk lift" href="/services/"><span class="tag">Included with every website</span><h3>Enquiry tracker</h3><div class="amt">₹10,000 <small>on its own</small></div><p>Every request in your Google Sheet, an instant email alert, status from new to won.</p></a>
+        <a class="pk lift" href="/services/"><h3>Monthly care</h3><div class="amt">₹3,000 <small>a month</small></div><p>Text and photo updates, backups, a monthly report and a 30-minute call.</p></a>
+        <a class="pk g lift" href="/crm-for-manufacturers/"><h3>CRM setup</h3><p>Zoho Bigin set up for how your factory sells, from ₹20,000.</p><span class="more">See the CRM packages</span></a>
+      </div>
+      <p style="margin-top:22px"><a href="/services/">Full package details</a></p>
+    </div></div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">{{ M.eyebrow("Our work") }}<h2>Built in your industry's language.</h2><p class="muted">Four live demo sites for fictional companies, one per industry. Each has a working quote form and enquiry tracker. Try them.</p></div>
+      <div class="demos-i">
+        <a class="dm lift" href="https://meru.sutrayaan.com/"><div class="shot"><img src="/assets/media/meru-phone.jpg" alt="Meru Precision demo site on a phone" width="320" height="397" loading="lazy"></div><div class="txt"><b>Meru Precision</b><span>CNC machining, Thane</span></div></a>
+        <a class="dm lift" href="https://polyvasa.sutrayaan.com/"><div class="shot"><img src="/assets/media/polyvasa-phone.jpg" alt="Polyvasa demo site on a phone" width="320" height="397" loading="lazy"></div><div class="txt"><b>Polyvasa</b><span>Injection moulding, Vasai</span></div></a>
+        <a class="dm lift" href="https://orvella.sutrayaan.com/"><div class="shot"><img src="/assets/media/orvella-phone.jpg" alt="Orvella demo site on a phone" width="320" height="397" loading="lazy"></div><div class="txt"><b>Orvella</b><span>Fine chemicals, Taloja</span></div></a>
+        <a class="dm lift" href="https://boxworks.sutrayaan.com/"><div class="shot"><img src="/assets/media/boxworks-phone.jpg" alt="Bhiwandi Boxworks demo site on a phone" width="320" height="397" loading="lazy"></div><div class="txt"><b>Bhiwandi Boxworks</b><span>Corrugated boxes, Bhiwandi</span></div></a>
+      </div>
+      <p class="small muted" style="margin-top:18px">All four companies are fictional and the photos are stock images. Your site would use your own plant, products and people. <a href="/work/">How each demo works</a></p>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head">{{ M.eyebrow("Questions") }}<h2>Asked by factory owners.</h2></div>
       <div class="faq">
@@ -96,10 +97,10 @@
     </div>
   </section>
 
-  <section class="band">
-    <div class="wrap">
-      <p>Get a free audit of your website, within 24 hours.</p>
-      <a class="btn btn-ghost" href="/audit/">Request an audit</a>
-    </div>
+  <section style="padding-top:0">
+    <div class="wide"><div class="icta">
+      <div><h2>Find out what your website is costing you.</h2><p>Tell us about your factory. Within 24 hours we'll send three fixes that bring in more enquiries. No obligation.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-saffron" href="/audit/">Get a free website audit</a><a class="btn btn-ghost" href="/contact/">Talk to us</a></div>
+    </div></div>
   </section>
 {% endblock %}

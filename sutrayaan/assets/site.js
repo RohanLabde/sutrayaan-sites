@@ -55,6 +55,10 @@
     const l=c[c.length-1]; d+=` C ${l[0]} ${l[1]+80}, ${l[0]+140} ${l[1]+60}, ${zb.width} ${l[1]+40}`; p.setAttribute("d",d);});}
   layoutZig(); addEventListener("resize",layoutZig); (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(layoutZig);
 
+  // home: the example enquiry moves from New to Won
+  const fs=$("#fStatus");
+  if(fs&&!reduce){const S=["New","Replied","Quoted","Won"];let i=0;setInterval(()=>{i=(i+1)%4;fs.textContent=S[i];fs.dataset.s=i},2200);}
+
   // audit form (home, free audit, contact)
   const form=$("#auditForm"); if(!form) return;
   function setErr(id,msg){const el=document.querySelector('.err[data-for="'+id+'"]');if(!el)return;el.hidden=!msg;el.textContent=msg||"";$("#"+id).classList.toggle("invalid",!!msg)}

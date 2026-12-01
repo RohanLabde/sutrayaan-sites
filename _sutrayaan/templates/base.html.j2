@@ -17,24 +17,24 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Sutrayaan: websites and enquiry systems for manufacturers">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#161A45">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231C1F4A'/%3E%3Cpath d='M7 29c6-16 22-18 18-6s-14 8-4-4 13-9 13-9' fill='none' stroke='%23F3A21B' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='7' cy='29' r='3' fill='%23F3A21B'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#2D6446">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%232D6446'/%3E%3Cpath d='M7 29c6-16 22-18 18-6s-14 8-4-4 13-9 13-9' fill='none' stroke='%23F2B544' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='7' cy='29' r='3' fill='%23F2B544'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css?v={{ ver }}">
 {% if page.key == 'home' %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Sutrayaan","url":"https://sutrayaan.com/","email":"rohan@sutrayaan.com","telephone":"+91-99675-55168","description":"Sutrayaan builds websites and enquiry trackers for manufacturers in Mumbai, Thane, Navi Mumbai, Vasai, Bhiwandi and Pune.","logo":"https://sutrayaan.com/assets/og.png","image":"https://sutrayaan.com/assets/og.png","priceRange":"₹30,000+","sameAs":["https://share.google/alNDYRVQt0xwBD50H","https://www.linkedin.com/company/sutrayaan/"],"knowsAbout":["Websites for manufacturers","CNC machining company websites","Plastic injection moulding company websites","Chemical manufacturer websites","Corrugated packaging company websites","Enquiry tracking","Google Business Profile setup"],"address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressRegion":"Maharashtra","addressCountry":"IN"},"areaServed":["Mumbai","Thane","Navi Mumbai","Vasai","Palghar","Bhiwandi","Pune"]}</script>
 {% endif %}</head>
 <body{% if page.key == 'home' %} class="home"{% endif %}>
 
-<header class="site{% if page.key == 'home' %} over{% endif %}" id="top">
+<header class="site" id="top">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Sutrayaan home"><b>Sutrayaan</b></a>
+    <a class="brand" href="/" aria-label="Sutrayaan home"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="var(--green)"/><path d="M7 21c5 0 3-10 9-10s4 10 9 10" fill="none" stroke="var(--saffron)" stroke-width="2.6" stroke-linecap="round"/></svg><b>Sutrayaan</b></a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
     <nav class="main" id="mainNav" aria-label="Main">
-      <div class="nl">{% for key, label, href in nav[:3] %}<a href="{{ href }}"{% if page.key == key or (key == 'guides' and page.article) or (key == 'services' and page.key == 'crm') %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</div>
-      <div class="nr">{% for key, label, href in nav[3:] %}<a href="{{ href }}"{% if page.key == key %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}<a href="/audit/" class="btn btn-ghost btn-sm"{% if page.key == 'audit' %} aria-current="page"{% endif %}>Free website audit</a></div>
+      {% for key, label, href in nav %}<a href="{{ href }}"{% if page.key == key or (key == 'guides' and page.article) or (key == 'services' and page.key == 'crm') %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}<a href="/audit/" class="btn btn-primary btn-sm"{% if page.key == 'audit' %} aria-current="page"{% endif %}>Free website audit</a>
     </nav>
   </div>
 </header>
@@ -48,14 +48,14 @@
   <div class="wrap">
     <div class="foot-top four">
       <div style="display:grid;gap:18px;align-content:start">
-        <a class="brand" href="/" style="color:#fff"><b>Sutrayaan</b></a>
+        <a class="brand" href="/" style="color:#fff"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#fff" fill-opacity=".1"/><path d="M7 21c5 0 3-10 9-10s4 10 9 10" fill="none" stroke="var(--saffron)" stroke-width="2.6" stroke-linecap="round"/></svg><b>Sutrayaan</b></a>
         <h2>The thread between your factory and your buyers.</h2>
-        <span style="color:#9EA2CC;font-size:.92rem">Websites and enquiry systems for manufacturers, Mumbai</span>
+        <span style="color:var(--deep-muted);font-size:.92rem">Websites and enquiry systems for manufacturers, Mumbai</span>
       </div>
       <div class="foot-col"><span class="eyebrow">Pages</span><a href="/work/">Work</a><a href="/services/">Services</a><a href="/crm-for-manufacturers/">CRM setup</a><a href="/guides/">Guides</a><a href="/audit/">Free audit</a><a href="/about/">About</a><a href="/contact/">Contact</a></div>
       <div class="foot-col"><span class="eyebrow">Industries</span>{% for o in industries %}<a href="{{ o.path }}">{{ o.nav }}</a>{% endfor %}<a href="/guides/factory-website-cost-india/">Website costs in India</a><a href="/guides/indiamart-vs-own-website/">IndiaMART vs website</a></div>
-      <div class="foot-col"><span class="eyebrow">Talk to us</span><a href="{{ wa }}" target="_blank" rel="noopener">WhatsApp +91 99675 55168</a><a href="mailto:rohan@sutrayaan.com">rohan@sutrayaan.com</a><a href="https://www.linkedin.com/company/sutrayaan/" target="_blank" rel="noopener">LinkedIn</a><span style="color:#9EA2CC">Mon–Sat, 10 am – 7 pm IST</span></div>
-      <div class="foot-col"><span class="eyebrow">Serving</span><span>Mumbai, Thane, Navi Mumbai</span><span>Vasai, Palghar, Bhiwandi, Pune</span><span style="color:#9EA2CC">Video calls anywhere in India</span></div>
+      <div class="foot-col"><span class="eyebrow">Talk to us</span><a href="{{ wa }}" target="_blank" rel="noopener">WhatsApp +91 99675 55168</a><a href="mailto:rohan@sutrayaan.com">rohan@sutrayaan.com</a><a href="https://www.linkedin.com/company/sutrayaan/" target="_blank" rel="noopener">LinkedIn</a><span style="color:var(--deep-muted)">Mon–Sat, 10 am – 7 pm IST</span></div>
+      <div class="foot-col"><span class="eyebrow">Serving</span><span>Mumbai, Thane, Navi Mumbai</span><span>Vasai, Palghar, Bhiwandi, Pune</span><span style="color:var(--deep-muted)">Video calls anywhere in India</span></div>
     </div>
     <div class="foot-bot"><span>© 2026 Sutrayaan</span><span>Sutra is thread. Yaan is vehicle.</span></div>
   </div>
