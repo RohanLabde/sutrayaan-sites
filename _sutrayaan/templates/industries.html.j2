@@ -1,0 +1,46 @@
+{% extends "base.html.j2" %}
+{% import "macros.j2" as M %}
+{% set rows = [
+  ("CNC machining and precision engineering", "Machine list, tolerances, materials and inspection equipment. A quote form that takes drawings.", "/websites-for-cnc-machining-companies/"),
+  ("Plastic injection moulding", "Press range by tonnage, the tool room, materials, and who owns the mould.", "/websites-for-plastic-injection-moulders/"),
+  ("Chemicals", "Products with CAS numbers and grades, certifications, and an easy way to ask for a CoA or SDS.", "/websites-for-chemical-manufacturers/"),
+  ("Corrugated boxes and packaging", "Box styles, ply and board grades, printing, minimum order and delivery area.", "/websites-for-corrugated-box-manufacturers/"),
+  ("Sheet metal and fabrication", "Materials and thickness range, laser, bending and welding capacity, biggest part size, and finishing.", ""),
+  ("Castings and forgings", "Metals and grades, weight range, in-house patterns or dies, machining, and the tests you run.", ""),
+  ("Auto components", "Certifications such as IATF 16949, the OEMs you supply, capacity, and whether you can export.", ""),
+  ("Electrical and electronic products", "Products with ratings, certifications where they apply, your test lab, and OEM or private-label work.", ""),
+  ("Textiles and technical fabrics", "Fabric types, GSM and widths, dyeing and finishing, minimum order per colour, and sampling.", ""),
+  ("Food ingredients and processing", "Product specifications, your FSSAI licence, food-safety certifications, pack sizes and export papers.", ""),
+  ("Pharma ingredients and intermediates", "Products with CAS numbers, quality systems and the documents buyers ask for before they audit you.", ""),
+  ("Industrial machinery and equipment", "Models with specifications, videos of machines working, installation, service and spare parts.", ""),
+] %}
+{% block content %}
+  <section class="page-hero">
+    <div class="wrap">
+      {{ M.eyebrow("Industries") }}
+      <h1>Websites for factories that <em>sell to businesses.</em></h1>
+      <p class="lede">Whatever you make, your buyers check a few things before they write to you. Your website should answer those first. Here is what that means in twelve industries.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="ind-grid">
+        {% for name, need, href in rows %}
+        <div class="ind-card">
+          <h2>{{ name }}</h2>
+          <p><b>What buyers check first:</b> {{ need }}</p>
+          {% if href %}<a href="{{ href }}">How we build for this industry</a>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      <div class="ind-note">
+        <h2>Don't see your industry?</h2>
+        <p>If you sell to other businesses, the basics are the same. Buyers want to know what you make, how well, how much you can supply and how to reach you. They also want a reply the same day. We start every project by learning what your buyers check, on one visit to your plant.</p>
+        <p class="small muted">Our four demo sites show how this works in practice for CNC, plastics, chemicals and packaging. <a href="/work/">See the demos</a></p>
+      </div>
+    </div>
+  </section>
+
+{{ M.cta_band("Find out what your website is <em>missing.</em>", "Tell us what you make. We'll review your site against what your buyers check, and send three fixes within 24 hours.", btn="Get a free website audit", href="/audit/", ghost="See our work", ghost_href="/work/") }}
+{% endblock %}

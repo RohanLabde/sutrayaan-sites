@@ -23,7 +23,7 @@
       </div>
       <div class="sec-head" style="margin-top:56px">{{ M.eyebrow("By industry") }}<h2 style="font-size:clamp(1.9rem,3.4vw,2.6rem)">Websites for your industry.</h2></div>
       <div class="ind-links">
-        {% for o in industries %}<a href="{{ o.path }}">{{ o.nav }} <span>→</span></a>{% endfor %}
+        {% for o in industries %}<a href="{{ o.path }}">{{ o.nav }} <span>→</span></a>{% endfor %}<a href="/industries/">All industries <span>→</span></a>
       </div>
     </div>
   </section>

@@ -22,10 +22,10 @@ NAV = [("work", "Work", "/work/"), ("services", "Services", "/services/"), ("gui
 PAGES = [
     dict(key="home", path="/", tpl="home.html.j2",
          title="Sutrayaan · Websites for Manufacturers in Mumbai",
-         desc="Websites and enquiry tracking for Indian manufacturers. CNC, plastics, chemicals and packaging. Free website audit in 24 hours."),
+         desc="Websites and enquiry tracking for Indian manufacturers that sell to other businesses. Free website audit in 24 hours."),
     dict(key="work", path="/work/", tpl="work.html.j2",
          title="Manufacturing Website Examples · Sutrayaan",
-         desc="Live demo websites for CNC, plastics, chemicals and packaging companies, each with a working quote form and enquiry tracker."),
+         desc="Live demo websites for manufacturers, each with a working quote form and enquiry tracker. Four sample industries: CNC, plastics, chemicals and packaging."),
     dict(key="services", path="/services/", tpl="services.html.j2",
          title="Website Packages and Prices · Sutrayaan",
          desc="Factory websites from ₹30,000, enquiry tracking and monthly care. Fixed quotes, and you own your domain and site."),
@@ -103,6 +103,8 @@ GUIDES = [
          h="How much does a factory website cost in India?", kicker="Costs",
          published="2026-11-07", updated="2026-11-07", updated_label="7 November 2026", article=True),
 ]
+PAGES.append(dict(key="industries", path="/industries/", tpl="industries.html.j2", title="Industries We Serve: Websites for Manufacturers · Sutrayaan",
+                  desc="Websites for Indian factories that sell to businesses: engineering, fabrication, castings, auto parts, electrical, textiles, food, pharma, machinery, chemicals, plastics and packaging."))
 PAGES.append(dict(key="guides", path="/guides/", tpl="guides.html.j2", title="Guides for Manufacturers · Sutrayaan",
                   desc="Plain guides for Indian manufacturers: what a website costs, IndiaMART vs your own site, and Zoho vs Salesforce.",))
 PAGES.extend(GUIDES)

@@ -58,7 +58,7 @@
       <div class="faq">
         {% for q, a in i.faq %}<details><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
       </div>
-      <p class="small" style="margin-top:24px">Other industries: {% for o in industries if o.key != i.key %}<a href="{{ o.path }}">{{ o.nav }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/guides/factory-website-cost-india/">What a factory website costs in India</a></p>
+      <p class="small" style="margin-top:24px"><a href="/industries/">All industries we serve</a>. Other industry pages: {% for o in industries if o.key != i.key %}<a href="{{ o.path }}">{{ o.nav }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/guides/factory-website-cost-india/">What a factory website costs in India</a></p>
     </div>
   </section>
 

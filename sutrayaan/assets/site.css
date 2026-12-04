@@ -775,3 +775,16 @@ nav.main a.btn-primary,nav.main a.btn-primary:hover{color:#fff}
   .menu-btn{display:block;border-color:var(--line-2)}
 }
 .pk.g .more{color:#FBEFD6;text-decoration:underline;text-decoration-color:var(--saffron);text-underline-offset:4px}.ccard.wa .eyebrow{color:#E4EFE6}
+/* industries hub */
+.ind-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ind-card{background:var(--panel,#fff);border:1px solid var(--line);border-radius:24px;padding:24px;display:grid;gap:10px;align-content:start}
+.ind-card h2{font-size:1.3rem;line-height:1.2}
+.ind-card p{margin:0;color:var(--ink-2);font-size:.97rem}
+.ind-card p b{color:var(--ink);font-weight:600}
+.ind-card a{color:var(--green);font-weight:600;text-underline-offset:4px}
+.ind-note{margin-top:40px;background:var(--sage-soft);border-radius:28px;padding:clamp(24px,4vw,44px);display:grid;gap:12px}
+.ind-note h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.ind-note p{margin:0;max-width:62ch}
+@media(max-width:920px){.ind-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.ind-grid{grid-template-columns:1fr}}
+@media (max-width:760px){.page-hero>.wrap{padding-bottom:130px}.page-hero>.wrap::after{opacity:.6}}
