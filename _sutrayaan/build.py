@@ -82,6 +82,11 @@ for ind in INDUSTRIES:
                       ind=ind))
 
 GUIDES = [
+    dict(key="guide-need-website", path="/guides/does-a-manufacturer-need-a-website/", tpl="guide_need_website.html.j2",
+         title="Does a Manufacturer Need a Website? An Honest Answer · Sutrayaan",
+         desc="If you want buyers who don't know you yet, yes; some factories can wait. What buyers check first, what IndiaMART and Google Maps can't do, and a 3-question test.",
+         h="Does a manufacturer need a website?", kicker="Websites",
+         published="2026-12-07", updated="2026-12-07", updated_label="7 December 2026", article=True),
     dict(key="guide-crm-erp", path="/guides/crm-vs-erp-for-manufacturers/", tpl="guide_crm_erp.html.j2",
          title="CRM vs ERP for Manufacturers: Which Do You Need First? · Sutrayaan",
          desc="A CRM manages enquiries and quotes before the order; an ERP manages production, stock and billing after it. Costs, options and which a factory needs first.",
